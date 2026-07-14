@@ -15,19 +15,20 @@
 
 ### Windows (PowerShell)
 ```powershell
-irm https://raw.githubusercontent.com/user/Ultron/main/install.ps1 | iex
+irm https://raw.githubusercontent.com/Lucas-Grid/Ultron/main/install.ps1 | iex
 ```
 
 ### Linux/macOS
 ```bash
-curl -fsSL https://raw.githubusercontent.com/user/Ultron/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/Lucas-Grid/Ultron/main/install.sh | bash
 ```
 
 ### Manual Install
 ```bash
-cd C:\Users\vinot\Downloads\Ultron
+git clone https://github.com/Lucas-Grid/Ultron.git
+cd Ultron
 pip install -e ".[dev]"
-python -m ultron doctor
+ultron doctor
 ```
 
 ## Configuration
