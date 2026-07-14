@@ -3,7 +3,7 @@ name = "ultron"
 version = "1.0.0"
 description = "Hybrid CLI AI Agent: Claude Code reasoning + Hermes Agent tool use"
 readme = "README.md"
-requires-python = ">=3.11,<3.13"
+requires-python = ">=3.11,<3.14"
 dependencies = [
     # Core Orchestration - pinned to compatible versions
     "langchain==0.2.16",
@@ -12,13 +12,16 @@ dependencies = [
     "langgraph==0.2.34",
     "langsmith==0.1.142",
     
-    # Retrieval & RAG
-        "llama-index==0.10.63",
-        "llama-index-llms-langchain==0.3.0",
-        "llama-index-vector-stores-faiss==0.1.2",
-        "llama-index-embeddings-huggingface==0.7.0",
-        "faiss-cpu==1.14.3",
-        "sentence-transformers==5.6.0",
+    # Retrieval & RAG (llama-index 0.10.x ecosystem - all pinned to core 0.10.x)
+    "llama-index==0.10.63",
+    "llama-index-llms-langchain==0.3.0",
+    "llama-index-vector-stores-faiss==0.1.2",
+    "llama-index-embeddings-huggingface==0.1.4",
+    "faiss-cpu==1.14.3",
+    "sentence-transformers==2.7.0",
+    "transformers==4.44.2",
+    "tokenizers==0.19.1",
+    "huggingface-hub==0.24.7",
     
     # Provider Abstraction — NVIDIA NIM PRIMARY
     "langchain-nvidia-ai-endpoints==0.1.6",

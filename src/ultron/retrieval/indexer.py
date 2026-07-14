@@ -45,15 +45,15 @@ class CodebaseIndexer:
         self._initialized = False
     
     async def initialize(self) -> None:
-        """Initialize the indexer"""
+        """Initialize the indexer (lightweight — embedding weights downloaded lazily)."""
         if self._initialized:
             return
         
-        # Configure LlamaIndex settings
-        Settings.embed_model = HuggingFaceEmbedding(
-            model_name=settings.embedding_model,
-            cache_folder=str(self.index_dir / "embeddings"),
-        )
+        # Point LlamaIndex at our local HuggingFace embed model so it never
+        # falls back to the default OpenAI model (which needs a network/API key).
+        # Constructing the object is cheap; weights download on first inference.
+        self._get_embed_model()
+        
         Settings.chunk_size = settings.chunk_size
         Settings.chunk_overlap = settings.chunk_overlap
         # Disable LLM for retrieval-only use
@@ -69,13 +69,23 @@ class CodebaseIndexer:
         
         self._vector_store = FaissVectorStore(faiss_index=self._faiss_index)
         
-        # Try to load existing index
+        # Try to load existing index metadata (does not download embeddings)
         await self._load_or_create_index()
         
         # Start file watcher
         self._start_watcher()
         
         self._initialized = True
+    
+    def _get_embed_model(self):
+        """Lazily construct the HuggingFace embedding model (downloads on first use)."""
+        if getattr(self, "_embed_model", None) is None:
+            self._embed_model = HuggingFaceEmbedding(
+                model_name=settings.embedding_model,
+                cache_folder=str(self.index_dir / "embeddings"),
+            )
+            Settings.embed_model = self._embed_model
+        return self._embed_model
     
     async def _load_or_create_index(self) -> None:
         """Load existing index or create new one"""
@@ -89,8 +99,10 @@ class CodebaseIndexer:
             self._query_engine = self._index.as_query_engine(similarity_top_k=10)
             await self._load_file_hashes()
         except Exception:
-            # Create fresh index
-            await self.reindex()
+            # No existing index — create an empty one (defer embedding until first query/reindex)
+            from llama_index.core import VectorStoreIndex
+            self._index = VectorStoreIndex([], vector_store=self._vector_store)
+            self._query_engine = self._index.as_query_engine(similarity_top_k=10)
     
     async def _load_file_hashes(self) -> None:
         """Load cached file hashes"""
@@ -179,6 +191,9 @@ class CodebaseIndexer:
     
     async def reindex(self, force: bool = False) -> int:
         """Full reindex of workspace"""
+        # Ensure embedding model is loaded before indexing
+        self._get_embed_model()
+        
         # Find all indexable files
         all_files = []
         for path in self.workspace_root.rglob("*"):
@@ -213,6 +228,9 @@ class CodebaseIndexer:
         """Query the index"""
         if not self._query_engine:
             return []
+        
+        # Ensure embedding model is available for query embedding
+        self._get_embed_model()
         
         # Execute query
         response = await asyncio.get_event_loop().run_in_executor(

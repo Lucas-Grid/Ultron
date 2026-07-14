@@ -38,3 +38,8 @@ htmlcov/
 
 # Build
 *.spec.bak
+
+# Personal / local-only (not for shared repo)
+.obsidian/
+Obsidian Memory.md
+Project/

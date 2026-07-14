@@ -160,8 +160,19 @@ class NVIDIANIMProvider(LLMProvider):
     
     def create_chat_model(self, model_spec: ModelSpec, **kwargs) -> BaseChatModel:
         """Create ChatNVIDIA instance with model-specific config"""
-        api_key = kwargs.get("api_key") or self.config.api_key
-        api_base = kwargs.get("api_base") or self.config.api_base
+        # Fall back to live env var at call time (config may have been
+        # loaded after provider registration at import time)
+        api_key = (
+            kwargs.get("api_key")
+            or self.config.api_key
+            or (os.getenv(model_spec.api_key_env) if model_spec.api_key_env else None)
+            or os.getenv("NVIDIA_API_KEY")
+        )
+        api_base = (
+            kwargs.get("api_base")
+            or self.config.api_base
+            or os.getenv("NVIDIA_API_BASE", "https://integrate.api.nvidia.com/v1")
+        )
         
         return ChatNVIDIA(
             model=model_spec.model_id,
@@ -179,8 +190,9 @@ class NVIDIANIMProvider(LLMProvider):
         """Test NIM connectivity"""
         try:
             import httpx
+            api_key = self.config.api_key or os.getenv("NVIDIA_API_KEY")
             async with httpx.AsyncClient(timeout=10.0) as client:
-                headers = {"Authorization": f"Bearer {self.config.api_key}"} if self.config.api_key else {}
+                headers = {"Authorization": f"Bearer {api_key}"} if api_key else {}
                 resp = await client.get(f"{self.config.api_base}/models", headers=headers)
                 return resp.status_code == 200
         except Exception:

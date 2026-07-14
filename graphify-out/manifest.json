@@ -1,0 +1,342 @@
+{
+  ".obsidian/app.json": {
+    "mtime": 1784025021.3274271,
+    "ast_hash": "99914b932bd37a50b983c5e7c90ae93b",
+    "semantic_hash": "99914b932bd37a50b983c5e7c90ae93b"
+  },
+  ".obsidian/appearance.json": {
+    "mtime": 1784025021.3274271,
+    "ast_hash": "99914b932bd37a50b983c5e7c90ae93b",
+    "semantic_hash": "99914b932bd37a50b983c5e7c90ae93b"
+  },
+  ".obsidian/community-plugins.json": {
+    "mtime": 1784025133.2709184,
+    "ast_hash": "29c93773f4b2e083e8c66b7297565faf",
+    "semantic_hash": "29c93773f4b2e083e8c66b7297565faf"
+  },
+  ".obsidian/core-plugins.json": {
+    "mtime": 1784025020.8906105,
+    "ast_hash": "7c877bea49eaeabb100563bd157b9051",
+    "semantic_hash": "7c877bea49eaeabb100563bd157b9051"
+  },
+  ".obsidian/graph.json": {
+    "mtime": 1784025717.511,
+    "ast_hash": "48e66b82d1d5b62cd34f470bcae66509",
+    "semantic_hash": "48e66b82d1d5b62cd34f470bcae66509"
+  },
+  ".obsidian/plugins/hermes-agent/main.js": {
+    "mtime": 1784025125.572922,
+    "ast_hash": "44a59f3ec409a6f611097ffba275311d",
+    "semantic_hash": "44a59f3ec409a6f611097ffba275311d"
+  },
+  ".obsidian/plugins/hermes-agent/manifest.json": {
+    "mtime": 1784025124.8052015,
+    "ast_hash": "89983bd2b54cea59cad6718ad892a8af",
+    "semantic_hash": "89983bd2b54cea59cad6718ad892a8af"
+  },
+  ".obsidian/workspace.json": {
+    "mtime": 1784025414.4192452,
+    "ast_hash": "4b93d9815cc9fa0c585180e75818440b",
+    "semantic_hash": "4b93d9815cc9fa0c585180e75818440b"
+  },
+  "Project/.obsidian/app.json": {
+    "mtime": 1784025003.100391,
+    "ast_hash": "af5ad4a0f4b32568a8f63e75843451f0",
+    "semantic_hash": "af5ad4a0f4b32568a8f63e75843451f0"
+  },
+  "Project/.obsidian/appearance.json": {
+    "mtime": 1784025003.10154,
+    "ast_hash": "99914b932bd37a50b983c5e7c90ae93b",
+    "semantic_hash": "99914b932bd37a50b983c5e7c90ae93b"
+  },
+  "Project/.obsidian/community-plugins.json": {
+    "mtime": 1784024783.4791503,
+    "ast_hash": "5604e6f6aa1b5b2ac18fd39d67595d18",
+    "semantic_hash": "5604e6f6aa1b5b2ac18fd39d67595d18"
+  },
+  "Project/.obsidian/core-plugins.json": {
+    "mtime": 1784024782.9166226,
+    "ast_hash": "50146d40450696a4755f8dc6a329178a",
+    "semantic_hash": "50146d40450696a4755f8dc6a329178a"
+  },
+  "Project/.obsidian/graph.json": {
+    "mtime": 1784024916.6,
+    "ast_hash": "41ffa915f9d880d061cd7db53a247fe1",
+    "semantic_hash": "41ffa915f9d880d061cd7db53a247fe1"
+  },
+  "Project/.obsidian/plugins/hermes-console/data.json": {
+    "mtime": 1784024963.391,
+    "ast_hash": "ab55a2f7679259f34c728240b6b7102d",
+    "semantic_hash": "ab55a2f7679259f34c728240b6b7102d"
+  },
+  "Project/.obsidian/plugins/hermes-console/main.js": {
+    "mtime": 1784024545.3607876,
+    "ast_hash": "e1b3b53c0f21cb6eddd3ff8e42b0d686",
+    "semantic_hash": "e1b3b53c0f21cb6eddd3ff8e42b0d686"
+  },
+  "Project/.obsidian/plugins/hermes-console/manifest.json": {
+    "mtime": 1784024544.586108,
+    "ast_hash": "256cff3325a430c1bfaae2cdb8f4fed8",
+    "semantic_hash": "256cff3325a430c1bfaae2cdb8f4fed8"
+  },
+  "Project/.obsidian/workspace.json": {
+    "mtime": 1784025011.7903662,
+    "ast_hash": "cda7875897e763637fc370ac21a94f6f",
+    "semantic_hash": "cda7875897e763637fc370ac21a94f6f"
+  },
+  "install.ps1": {
+    "mtime": 1784019387.548792,
+    "ast_hash": "fb5c412425e3f429c421d3059761e74c",
+    "semantic_hash": "fb5c412425e3f429c421d3059761e74c"
+  },
+  "install.sh": {
+    "mtime": 1784019419.1889558,
+    "ast_hash": "925e64d27d3e0b06faba8bfb7cad84a4",
+    "semantic_hash": "925e64d27d3e0b06faba8bfb7cad84a4"
+  },
+  "pyproject.toml": {
+    "mtime": 1784032848.8215778,
+    "ast_hash": "3af123d79434a0c8cb4d8c71ea4e3d39",
+    "semantic_hash": "3af123d79434a0c8cb4d8c71ea4e3d39"
+  },
+  "scripts/build_executable.py": {
+    "mtime": 1783956597.8477697,
+    "ast_hash": "3850515bbf13351747a1f98b4cc28213",
+    "semantic_hash": "3850515bbf13351747a1f98b4cc28213"
+  },
+  "src/ultron/__init__.py": {
+    "mtime": 1784008248.804269,
+    "ast_hash": "91641b96ccd3da06cec500a775bbf12a",
+    "semantic_hash": "91641b96ccd3da06cec500a775bbf12a"
+  },
+  "src/ultron/__main__.py": {
+    "mtime": 1783956577.5349488,
+    "ast_hash": "66075e795b13cd4e88874cbb820ca748",
+    "semantic_hash": "66075e795b13cd4e88874cbb820ca748"
+  },
+  "src/ultron/agents/__init__.py": {
+    "mtime": 1783956430.9297287,
+    "ast_hash": "0573705b89a7e063f5048fd5e52eabe0",
+    "semantic_hash": "0573705b89a7e063f5048fd5e52eabe0"
+  },
+  "src/ultron/agents/multi_agent.py": {
+    "mtime": 1784005488.1436665,
+    "ast_hash": "fdb61ca1501cdcc6872ef76056f89596",
+    "semantic_hash": "fdb61ca1501cdcc6872ef76056f89596"
+  },
+  "src/ultron/agents/react_agent.py": {
+    "mtime": 1784009822.3916864,
+    "ast_hash": "4cf298d2114ef656397394f326ea4c24",
+    "semantic_hash": "4cf298d2114ef656397394f326ea4c24"
+  },
+  "src/ultron/agents/roles/__init__.py": {
+    "mtime": 1783956210.1763184,
+    "ast_hash": "f242ab709641e63c43dd175347043067",
+    "semantic_hash": "f242ab709641e63c43dd175347043067"
+  },
+  "src/ultron/agents/roles/coder.py": {
+    "mtime": 1784006747.9210932,
+    "ast_hash": "0772ad3d4df2759ab0b5eb8e719f9d4b",
+    "semantic_hash": "0772ad3d4df2759ab0b5eb8e719f9d4b"
+  },
+  "src/ultron/agents/roles/documenter.py": {
+    "mtime": 1784007054.722441,
+    "ast_hash": "82eae9b27b915569849b661b4d2b01a7",
+    "semantic_hash": "82eae9b27b915569849b661b4d2b01a7"
+  },
+  "src/ultron/agents/roles/planner.py": {
+    "mtime": 1784005605.4852693,
+    "ast_hash": "e2779b56f2edeb2fc45364995ab63f6f",
+    "semantic_hash": "e2779b56f2edeb2fc45364995ab63f6f"
+  },
+  "src/ultron/agents/roles/reviewer.py": {
+    "mtime": 1784006831.33907,
+    "ast_hash": "9d7a2ff8aae95dbe6606c2162e1041bb",
+    "semantic_hash": "9d7a2ff8aae95dbe6606c2162e1041bb"
+  },
+  "src/ultron/agents/roles/tester.py": {
+    "mtime": 1784006908.498397,
+    "ast_hash": "9b23ae2e5d0a808db33cd2f55bdf2d7f",
+    "semantic_hash": "9b23ae2e5d0a808db33cd2f55bdf2d7f"
+  },
+  "src/ultron/cli/__init__.py": {
+    "mtime": 1783956426.0276945,
+    "ast_hash": "f3d6c5fcc8747d442570e43af9af16dd",
+    "semantic_hash": "f3d6c5fcc8747d442570e43af9af16dd"
+  },
+  "src/ultron/cli/main.py": {
+    "mtime": 1783956572.3944683,
+    "ast_hash": "3008fea9485fa455288dddd5bc8404b9",
+    "semantic_hash": "3008fea9485fa455288dddd5bc8404b9"
+  },
+  "src/ultron/core/__init__.py": {
+    "mtime": 1783991940.0357146,
+    "ast_hash": "503b3e40fe74e0a9b749c633c9ac5b2d",
+    "semantic_hash": "503b3e40fe74e0a9b749c633c9ac5b2d"
+  },
+  "src/ultron/core/config.py": {
+    "mtime": 1784003883.3494098,
+    "ast_hash": "406440ffe42a2c8cd7d3f3622e9af627",
+    "semantic_hash": "406440ffe42a2c8cd7d3f3622e9af627"
+  },
+  "src/ultron/core/providers.py": {
+    "mtime": 1783955461.7215335,
+    "ast_hash": "95d8a04bc1143940e5ce3b40189b18c3",
+    "semantic_hash": "95d8a04bc1143940e5ce3b40189b18c3"
+  },
+  "src/ultron/core/providers_anthropic.py": {
+    "mtime": 1783991156.4750733,
+    "ast_hash": "7b449eefdfd0f680128f3a9449d9b75a",
+    "semantic_hash": "7b449eefdfd0f680128f3a9449d9b75a"
+  },
+  "src/ultron/core/providers_groq.py": {
+    "mtime": 1783991171.2012136,
+    "ast_hash": "90fb28c6aead55a74e30a4733e051d9d",
+    "semantic_hash": "90fb28c6aead55a74e30a4733e051d9d"
+  },
+  "src/ultron/core/providers_nim.py": {
+    "mtime": 1784022296.420779,
+    "ast_hash": "6c8a22150cc892616c1afb9d29670ef6",
+    "semantic_hash": "6c8a22150cc892616c1afb9d29670ef6"
+  },
+  "src/ultron/core/providers_ollama.py": {
+    "mtime": 1783955543.0222175,
+    "ast_hash": "a47d7252869778a58edb71b90030528c",
+    "semantic_hash": "a47d7252869778a58edb71b90030528c"
+  },
+  "src/ultron/core/providers_openai.py": {
+    "mtime": 1783955530.679208,
+    "ast_hash": "84f03eef8e6bb49496169260761b4566",
+    "semantic_hash": "84f03eef8e6bb49496169260761b4566"
+  },
+  "src/ultron/core/router.py": {
+    "mtime": 1783955615.308136,
+    "ast_hash": "fc19fe8294fe07ea4c79ab40d3d41a56",
+    "semantic_hash": "fc19fe8294fe07ea4c79ab40d3d41a56"
+  },
+  "src/ultron/memory/__init__.py": {
+    "mtime": 1783956451.6255763,
+    "ast_hash": "2b44f6a0c4d4954c0bc7e25835c8d430",
+    "semantic_hash": "2b44f6a0c4d4954c0bc7e25835c8d430"
+  },
+  "src/ultron/memory/long_term.py": {
+    "mtime": 1783956446.924595,
+    "ast_hash": "db2c334b9592933ef2c52dbef76d9c1a",
+    "semantic_hash": "db2c334b9592933ef2c52dbef76d9c1a"
+  },
+  "src/ultron/memory/short_term.py": {
+    "mtime": 1783956457.648301,
+    "ast_hash": "92dec1ebeb4568fe33b031017e314ba3",
+    "semantic_hash": "92dec1ebeb4568fe33b031017e314ba3"
+  },
+  "src/ultron/observability/cost_tracker.py": {
+    "mtime": 1783956266.1650076,
+    "ast_hash": "0d9660f3b19e7ab5f2b6a1e0b739b465",
+    "semantic_hash": "0d9660f3b19e7ab5f2b6a1e0b739b465"
+  },
+  "src/ultron/observability/token_counter.py": {
+    "mtime": 1783956251.5148063,
+    "ast_hash": "dd561e4c3cd6e70f586fc15d9e93f1cb",
+    "semantic_hash": "dd561e4c3cd6e70f586fc15d9e93f1cb"
+  },
+  "src/ultron/observability/tracer.py": {
+    "mtime": 1783956243.5599873,
+    "ast_hash": "7ce08b02f4ca998b9c5714ec6f801047",
+    "semantic_hash": "7ce08b02f4ca998b9c5714ec6f801047"
+  },
+  "src/ultron/output/parser.py": {
+    "mtime": 1783956235.073923,
+    "ast_hash": "e6ae979481cdf54b5b3dae64eae52094",
+    "semantic_hash": "e6ae979481cdf54b5b3dae64eae52094"
+  },
+  "src/ultron/output/schemas.py": {
+    "mtime": 1783956225.9251902,
+    "ast_hash": "976e7e5bef0852c7fe6d8153b1559e13",
+    "semantic_hash": "976e7e5bef0852c7fe6d8153b1559e13"
+  },
+  "src/ultron/retrieval/indexer.py": {
+    "mtime": 1784023321.9583127,
+    "ast_hash": "4011455b91165b15d1eec3812f322c9f",
+    "semantic_hash": "4011455b91165b15d1eec3812f322c9f"
+  },
+  "src/ultron/tools/__init__.py": {
+    "mtime": 1784001595.7007205,
+    "ast_hash": "0ce6eb4a6a05f37dd658ea93a274d65a",
+    "semantic_hash": "0ce6eb4a6a05f37dd658ea93a274d65a"
+  },
+  "src/ultron/tools/diff_applier.py": {
+    "mtime": 1784001178.393157,
+    "ast_hash": "dec2b74eb279f1bd1fd3b98e8a823c52",
+    "semantic_hash": "dec2b74eb279f1bd1fd3b98e8a823c52"
+  },
+  "src/ultron/tools/filesystem.py": {
+    "mtime": 1784000813.6141632,
+    "ast_hash": "88f5e9fbbe95c646a989883e7ad7a7e1",
+    "semantic_hash": "88f5e9fbbe95c646a989883e7ad7a7e1"
+  },
+  "src/ultron/tools/git.py": {
+    "mtime": 1784000930.0989833,
+    "ast_hash": "8a5e9a6f6f17f85ea79cdca986a33f40",
+    "semantic_hash": "8a5e9a6f6f17f85ea79cdca986a33f40"
+  },
+  "src/ultron/tools/registry.py": {
+    "mtime": 1784004558.7039907,
+    "ast_hash": "e184f682dca4f1b01782f48002b0d5a9",
+    "semantic_hash": "e184f682dca4f1b01782f48002b0d5a9"
+  },
+  "src/ultron/tools/retrieval.py": {
+    "mtime": 1784001032.0555987,
+    "ast_hash": "8d7d4256ac21cf02928592c37bf016e7",
+    "semantic_hash": "8d7d4256ac21cf02928592c37bf016e7"
+  },
+  "src/ultron/tools/shell.py": {
+    "mtime": 1783997952.667708,
+    "ast_hash": "357535a51110b542982f23880e78a9f2",
+    "semantic_hash": "357535a51110b542982f23880e78a9f2"
+  },
+  "src/ultron/utils/path.py": {
+    "mtime": 1783956076.7670095,
+    "ast_hash": "6b3ec5afd91456e4b25b504cdf85d0c0",
+    "semantic_hash": "6b3ec5afd91456e4b25b504cdf85d0c0"
+  },
+  "src/ultron/utils/validation.py": {
+    "mtime": 1784001288.6546998,
+    "ast_hash": "c8feeee29fdace1b9d7f1b97062eec7b",
+    "semantic_hash": "c8feeee29fdace1b9d7f1b97062eec7b"
+  },
+  "AGENTS.md": {
+    "mtime": 1784013680.8475835,
+    "ast_hash": "71ad95395b4163771809ba620fb9a4bb",
+    "semantic_hash": "71ad95395b4163771809ba620fb9a4bb"
+  },
+  "CHANGELOG.md": {
+    "mtime": 1784014046.2294505,
+    "ast_hash": "e99a9616232827f0425adcda0348703e",
+    "semantic_hash": "e99a9616232827f0425adcda0348703e"
+  },
+  "MASTER_PLAN.md": {
+    "mtime": 1783953971.3256028,
+    "ast_hash": "66f97fbaea00591a976ba4f37bdf95b3",
+    "semantic_hash": "66f97fbaea00591a976ba4f37bdf95b3"
+  },
+  "Obsidian Memory.md": {
+    "mtime": 1784025075.4205284,
+    "ast_hash": "68b329da9893e34099c7d8ad5cb9c940",
+    "semantic_hash": "68b329da9893e34099c7d8ad5cb9c940"
+  },
+  "Project/Welcome.md": {
+    "mtime": 1784024375.8231304,
+    "ast_hash": "5dce4937496ad2d20178a7578f1a1368",
+    "semantic_hash": "5dce4937496ad2d20178a7578f1a1368"
+  },
+  "README.md": {
+    "mtime": 1784016287.891685,
+    "ast_hash": "2a8839467999d3799f805c64b42669cb",
+    "semantic_hash": "2a8839467999d3799f805c64b42669cb"
+  },
+  "constraints.txt": {
+    "mtime": 1784020182.7049682,
+    "ast_hash": "c568e66a8e7edd388f07e0023be88eda",
+    "semantic_hash": "c568e66a8e7edd388f07e0023be88eda"
+  }
+}

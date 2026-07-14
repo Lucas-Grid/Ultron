@@ -1,0 +1,3169 @@
+{
+  "communities": {
+    "0": [
+      "project_obsidian_plugins_hermes_console_main",
+      "project_obsidian_plugins_hermes_console_main_activeencoding",
+      "project_obsidian_plugins_hermes_console_main_activeprotocol",
+      "project_obsidian_plugins_hermes_console_main_activeversion",
+      "project_obsidian_plugins_hermes_console_main_adddecoration",
+      "project_obsidian_plugins_hermes_console_main_addeschandler",
+      "project_obsidian_plugins_hermes_console_main_addlinetozone",
+      "project_obsidian_plugins_hermes_console_main_addlistener",
+      "project_obsidian_plugins_hermes_console_main_aremouseeventsactive",
+      "project_obsidian_plugins_hermes_console_main_areselectionvaluesreversed",
+      "project_obsidian_plugins_hermes_console_main_basey",
+      "project_obsidian_plugins_hermes_console_main_buffer",
+      "project_obsidian_plugins_hermes_console_main_cachedsearchterm",
+      "project_obsidian_plugins_hermes_console_main_clearactivedecoration",
+      "project_obsidian_plugins_hermes_console_main_clearcachedterm",
+      "project_obsidian_plugins_hermes_console_main_clearhandler",
+      "project_obsidian_plugins_hermes_console_main_coalesce",
+      "project_obsidian_plugins_hermes_console_main_colors",
+      "project_obsidian_plugins_hermes_console_main_compositionend",
+      "project_obsidian_plugins_hermes_console_main_compositionupdate",
+      "project_obsidian_plugins_hermes_console_main_create",
+      "project_obsidian_plugins_hermes_console_main_currentlink",
+      "project_obsidian_plugins_hermes_console_main_cursorx",
+      "project_obsidian_plugins_hermes_console_main_cursory",
+      "project_obsidian_plugins_hermes_console_main_decode",
+      "project_obsidian_plugins_hermes_console_main_deregister",
+      "project_obsidian_plugins_hermes_console_main_didoptionschange",
+      "project_obsidian_plugins_hermes_console_main_dimensions",
+      "project_obsidian_plugins_hermes_console_main_ei_symbol_iterator_zt_symbol_tostringtag_ei",
+      "project_obsidian_plugins_hermes_console_main_elapsed",
+      "project_obsidian_plugins_hermes_console_main_emit",
+      "project_obsidian_plugins_hermes_console_main_emitmany",
+      "project_obsidian_plugins_hermes_console_main_equalevents",
+      "project_obsidian_plugins_hermes_console_main_explainevents",
+      "project_obsidian_plugins_hermes_console_main_finalizecomposition",
+      "project_obsidian_plugins_hermes_console_main_finalselectionend",
+      "project_obsidian_plugins_hermes_console_main_finalselectionstart",
+      "project_obsidian_plugins_hermes_console_main_findlastmaxby",
+      "project_obsidian_plugins_hermes_console_main_findresultindex",
+      "project_obsidian_plugins_hermes_console_main_fireresultschanged",
+      "project_obsidian_plugins_hermes_console_main_flush",
+      "project_obsidian_plugins_hermes_console_main_fromarray",
+      "project_obsidian_plugins_hermes_console_main_fromerror",
+      "project_obsidian_plugins_hermes_console_main_frompromise",
+      "project_obsidian_plugins_hermes_console_main_getbufferelements",
+      "project_obsidian_plugins_hermes_console_main_getcolor",
+      "project_obsidian_plugins_hermes_console_main_getcss",
+      "project_obsidian_plugins_hermes_console_main_getdisplaytext",
+      "project_obsidian_plugins_hermes_console_main_geticon",
+      "project_obsidian_plugins_hermes_console_main_getitems",
+      "project_obsidian_plugins_hermes_console_main_getitemtext",
+      "project_obsidian_plugins_hermes_console_main_getlinefromcache",
+      "project_obsidian_plugins_hermes_console_main_getlinkdata",
+      "project_obsidian_plugins_hermes_console_main_getservice",
+      "project_obsidian_plugins_hermes_console_main_getunexpectederrorhandler",
+      "project_obsidian_plugins_hermes_console_main_getviewtype",
+      "project_obsidian_plugins_hermes_console_main_getwhitespacecell",
+      "project_obsidian_plugins_hermes_console_main_gn",
+      "project_obsidian_plugins_hermes_console_main_gs",
+      "project_obsidian_plugins_hermes_console_main_handleanytextareachanges",
+      "project_obsidian_plugins_hermes_console_main_handlecursormove",
+      "project_obsidian_plugins_hermes_console_main_handleintersectionchange",
+      "project_obsidian_plugins_hermes_console_main_handlescroll",
+      "project_obsidian_plugins_hermes_console_main_handletouchstart",
+      "project_obsidian_plugins_hermes_console_main_haslisteners",
+      "project_obsidian_plugins_hermes_console_main_hasrenderer",
+      "project_obsidian_plugins_hermes_console_main_hasscrollback",
+      "project_obsidian_plugins_hermes_console_main_hasselection",
+      "project_obsidian_plugins_hermes_console_main_hasvalidsize",
+      "project_obsidian_plugins_hermes_console_main_init",
+      "project_obsidian_plugins_hermes_console_main_iscancellationrequested",
+      "project_obsidian_plugins_hermes_console_main_iscomposing",
+      "project_obsidian_plugins_hermes_console_main_iscursorinviewport",
+      "project_obsidian_plugins_hermes_console_main_isdisposed",
+      "project_obsidian_plugins_hermes_console_main_iserrornotelemetry",
+      "project_obsidian_plugins_hermes_console_main_isnotecontextenabled",
+      "project_obsidian_plugins_hermes_console_main_isready",
+      "project_obsidian_plugins_hermes_console_main_isreflowenabled",
+      "project_obsidian_plugins_hermes_console_main_isvalidsearchterm",
+      "project_obsidian_plugins_hermes_console_main_iswrapped",
+      "project_obsidian_plugins_hermes_console_main_keydown",
+      "project_obsidian_plugins_hermes_console_main_keys",
+      "project_obsidian_plugins_hermes_console_main_lastsearchoptions",
+      "project_obsidian_plugins_hermes_console_main_length",
+      "project_obsidian_plugins_hermes_console_main_lineadjacenttozone",
+      "project_obsidian_plugins_hermes_console_main_lineintersectszone",
+      "project_obsidian_plugins_hermes_console_main_list",
+      "project_obsidian_plugins_hermes_console_main_loadaddon",
+      "project_obsidian_plugins_hermes_console_main_loglevel",
+      "project_obsidian_plugins_hermes_console_main_markalldirty",
+      "project_obsidian_plugins_hermes_console_main_markdirty",
+      "project_obsidian_plugins_hermes_console_main_markrangedirty",
+      "project_obsidian_plugins_hermes_console_main_modifycolors",
+      "project_obsidian_plugins_hermes_console_main_nextstop",
+      "project_obsidian_plugins_hermes_console_main_oncancellationrequested",
+      "project_obsidian_plugins_hermes_console_main_onclose",
+      "project_obsidian_plugins_hermes_console_main_onunexpectederror",
+      "project_obsidian_plugins_hermes_console_main_onunexpectedexternalerror",
+      "project_obsidian_plugins_hermes_console_main_prevstop",
+      "project_obsidian_plugins_hermes_console_main_ps",
+      "project_obsidian_plugins_hermes_console_main_registereschandler",
+      "project_obsidian_plugins_hermes_console_main_registerintersectionobserver",
+      "project_obsidian_plugins_hermes_console_main_removelistener",
+      "project_obsidian_plugins_hermes_console_main_restorecolor",
+      "project_obsidian_plugins_hermes_console_main_restoreworkspacecloseguard",
+      "project_obsidian_plugins_hermes_console_main_searchresults",
+      "project_obsidian_plugins_hermes_console_main_selecteddecoration",
+      "project_obsidian_plugins_hermes_console_main_selectionend",
+      "project_obsidian_plugins_hermes_console_main_selectionstart",
+      "project_obsidian_plugins_hermes_console_main_set",
+      "project_obsidian_plugins_hermes_console_main_setcolor",
+      "project_obsidian_plugins_hermes_console_main_setcss",
+      "project_obsidian_plugins_hermes_console_main_setgcharset",
+      "project_obsidian_plugins_hermes_console_main_sethandlerfallback",
+      "project_obsidian_plugins_hermes_console_main_setlineincache",
+      "project_obsidian_plugins_hermes_console_main_setpadding",
+      "project_obsidian_plugins_hermes_console_main_setservice",
+      "project_obsidian_plugins_hermes_console_main_setunexpectederrorhandler",
+      "project_obsidian_plugins_hermes_console_main_setuptabstops",
+      "project_obsidian_plugins_hermes_console_main_shellpath",
+      "project_obsidian_plugins_hermes_console_main_shouldupdatehighlighting",
+      "project_obsidian_plugins_hermes_console_main_size",
+      "project_obsidian_plugins_hermes_console_main_st",
+      "project_obsidian_plugins_hermes_console_main_symbol_asynciterator",
+      "project_obsidian_plugins_hermes_console_main_terminalselector",
+      "project_obsidian_plugins_hermes_console_main_triggermouseevent",
+      "project_obsidian_plugins_hermes_console_main_updatecompositionelements",
+      "project_obsidian_plugins_hermes_console_main_updatecopyonselect",
+      "project_obsidian_plugins_hermes_console_main_updateicon",
+      "project_obsidian_plugins_hermes_console_main_updatelineheight",
+      "project_obsidian_plugins_hermes_console_main_updateresults",
+      "project_obsidian_plugins_hermes_console_main_values",
+      "project_obsidian_plugins_hermes_console_main_versions",
+      "project_obsidian_plugins_hermes_console_main_viewporty",
+      "project_obsidian_plugins_hermes_console_main_width",
+      "project_obsidian_plugins_hermes_console_main_wrappedaddondispose",
+      "project_obsidian_plugins_hermes_console_main_zones"
+    ],
+    "1": [
+      "abc",
+      "src_ultron_core_init",
+      "src_ultron_core_providers",
+      "src_ultron_core_providers_anthropic",
+      "src_ultron_core_providers_anthropic_anthropicprovider",
+      "src_ultron_core_providers_anthropic_anthropicprovider_available_models",
+      "src_ultron_core_providers_anthropic_anthropicprovider_create_chat_model",
+      "src_ultron_core_providers_anthropic_anthropicprovider_estimate_tokens",
+      "src_ultron_core_providers_anthropic_anthropicprovider_health_check",
+      "src_ultron_core_providers_anthropic_anthropicprovider_init",
+      "src_ultron_core_providers_anthropic_anthropicprovider_provider_type",
+      "src_ultron_core_providers_anthropic_py_basechatmodel",
+      "src_ultron_core_providers_anthropic_py_basemessage",
+      "src_ultron_core_providers_anthropic_rationale_1",
+      "src_ultron_core_providers_groq",
+      "src_ultron_core_providers_groq_groqprovider",
+      "src_ultron_core_providers_groq_groqprovider_available_models",
+      "src_ultron_core_providers_groq_groqprovider_create_chat_model",
+      "src_ultron_core_providers_groq_groqprovider_estimate_tokens",
+      "src_ultron_core_providers_groq_groqprovider_health_check",
+      "src_ultron_core_providers_groq_groqprovider_init",
+      "src_ultron_core_providers_groq_groqprovider_provider_type",
+      "src_ultron_core_providers_groq_py_basechatmodel",
+      "src_ultron_core_providers_groq_py_basemessage",
+      "src_ultron_core_providers_groq_rationale_1",
+      "src_ultron_core_providers_llmprovider",
+      "src_ultron_core_providers_llmprovider_available_models",
+      "src_ultron_core_providers_llmprovider_create_chat_model",
+      "src_ultron_core_providers_llmprovider_health_check",
+      "src_ultron_core_providers_llmprovider_provider_type",
+      "src_ultron_core_providers_modelcapability",
+      "src_ultron_core_providers_modelspec",
+      "src_ultron_core_providers_nim",
+      "src_ultron_core_providers_nim_nvidianimprovider",
+      "src_ultron_core_providers_nim_nvidianimprovider_available_models",
+      "src_ultron_core_providers_nim_nvidianimprovider_create_chat_model",
+      "src_ultron_core_providers_nim_nvidianimprovider_health_check",
+      "src_ultron_core_providers_nim_nvidianimprovider_init",
+      "src_ultron_core_providers_nim_nvidianimprovider_provider_type",
+      "src_ultron_core_providers_nim_py_basechatmodel",
+      "src_ultron_core_providers_nim_rationale_1",
+      "src_ultron_core_providers_nim_rationale_162",
+      "src_ultron_core_providers_nim_rationale_19",
+      "src_ultron_core_providers_nim_rationale_190",
+      "src_ultron_core_providers_ollama",
+      "src_ultron_core_providers_ollama_rationale_1",
+      "src_ultron_core_providers_openai",
+      "src_ultron_core_providers_openai_openaiprovider",
+      "src_ultron_core_providers_openai_openaiprovider_available_models",
+      "src_ultron_core_providers_openai_openaiprovider_create_chat_model",
+      "src_ultron_core_providers_openai_openaiprovider_estimate_tokens",
+      "src_ultron_core_providers_openai_openaiprovider_health_check",
+      "src_ultron_core_providers_openai_openaiprovider_init",
+      "src_ultron_core_providers_openai_openaiprovider_provider_type",
+      "src_ultron_core_providers_openai_py_basechatmodel",
+      "src_ultron_core_providers_openai_py_basemessage",
+      "src_ultron_core_providers_openai_rationale_1",
+      "src_ultron_core_providers_providerconfig",
+      "src_ultron_core_providers_providerregistry",
+      "src_ultron_core_providers_providerregistry_get_model",
+      "src_ultron_core_providers_providerregistry_get_provider",
+      "src_ultron_core_providers_providerregistry_init",
+      "src_ultron_core_providers_providerregistry_list_all_models",
+      "src_ultron_core_providers_providerregistry_list_models_by_capability",
+      "src_ultron_core_providers_providerregistry_register",
+      "src_ultron_core_providers_providertype",
+      "src_ultron_core_providers_py_basechatmodel",
+      "src_ultron_core_providers_py_basemodel",
+      "src_ultron_core_providers_py_enum",
+      "src_ultron_core_providers_py_str",
+      "src_ultron_core_providers_rationale_1",
+      "src_ultron_core_providers_rationale_105",
+      "src_ultron_core_providers_rationale_16",
+      "src_ultron_core_providers_rationale_27",
+      "src_ultron_core_providers_rationale_39",
+      "src_ultron_core_providers_rationale_57",
+      "src_ultron_core_providers_rationale_70",
+      "src_ultron_core_providers_rationale_81",
+      "src_ultron_core_providers_rationale_90",
+      "src_ultron_core_providers_rationale_95",
+      "src_ultron_core_router_routingdecision"
+    ],
+    "2": [
+      "src_ultron_agents_init",
+      "src_ultron_agents_init_rationale_1",
+      "src_ultron_agents_multi_agent",
+      "src_ultron_agents_multi_agent_multiagentorchestrator_init",
+      "src_ultron_agents_multi_agent_rationale_1",
+      "src_ultron_agents_react_agent",
+      "src_ultron_agents_react_agent_py_any",
+      "src_ultron_agents_react_agent_rationale_1",
+      "src_ultron_agents_react_agent_rationale_191",
+      "src_ultron_agents_react_agent_rationale_483",
+      "src_ultron_agents_react_agent_rationale_522",
+      "src_ultron_agents_react_agent_rationale_53",
+      "src_ultron_agents_react_agent_reactagent",
+      "src_ultron_agents_react_agent_reactagent_retrieve_context_node",
+      "src_ultron_agents_react_agent_reactagent_run",
+      "src_ultron_agents_react_agent_reactagent_stream",
+      "src_ultron_agents_roles_coder",
+      "src_ultron_agents_roles_coder_coderagent",
+      "src_ultron_agents_roles_coder_coderagent_implement",
+      "src_ultron_agents_roles_coder_coderagent_init",
+      "src_ultron_agents_roles_coder_coderresult",
+      "src_ultron_agents_roles_coder_py_basemodel",
+      "src_ultron_agents_roles_coder_rationale_1",
+      "src_ultron_agents_roles_coder_rationale_18",
+      "src_ultron_agents_roles_coder_rationale_25",
+      "src_ultron_agents_roles_coder_rationale_42",
+      "src_ultron_agents_roles_documenter",
+      "src_ultron_agents_roles_documenter_docresult",
+      "src_ultron_agents_roles_documenter_documenteragent",
+      "src_ultron_agents_roles_documenter_documenteragent_document",
+      "src_ultron_agents_roles_documenter_documenteragent_init",
+      "src_ultron_agents_roles_documenter_py_any",
+      "src_ultron_agents_roles_documenter_py_basemodel",
+      "src_ultron_agents_roles_documenter_rationale_1",
+      "src_ultron_agents_roles_documenter_rationale_18",
+      "src_ultron_agents_roles_documenter_rationale_25",
+      "src_ultron_agents_roles_documenter_rationale_42",
+      "src_ultron_agents_roles_init",
+      "src_ultron_agents_roles_init_rationale_1",
+      "src_ultron_agents_roles_planner",
+      "src_ultron_agents_roles_planner_planneragent",
+      "src_ultron_agents_roles_planner_planneragent_init",
+      "src_ultron_agents_roles_planner_planneragent_plan",
+      "src_ultron_agents_roles_planner_planresult",
+      "src_ultron_agents_roles_planner_py_basemodel",
+      "src_ultron_agents_roles_planner_rationale_1",
+      "src_ultron_agents_roles_planner_rationale_17",
+      "src_ultron_agents_roles_planner_rationale_26",
+      "src_ultron_agents_roles_planner_rationale_54",
+      "src_ultron_agents_roles_reviewer",
+      "src_ultron_agents_roles_reviewer_py_basemodel",
+      "src_ultron_agents_roles_reviewer_rationale_1",
+      "src_ultron_agents_roles_reviewer_rationale_18",
+      "src_ultron_agents_roles_reviewer_rationale_25",
+      "src_ultron_agents_roles_reviewer_rationale_56",
+      "src_ultron_agents_roles_reviewer_revieweragent",
+      "src_ultron_agents_roles_reviewer_revieweragent_init",
+      "src_ultron_agents_roles_reviewer_revieweragent_review",
+      "src_ultron_agents_roles_reviewer_reviewresult",
+      "src_ultron_agents_roles_tester",
+      "src_ultron_agents_roles_tester_py_basemodel",
+      "src_ultron_agents_roles_tester_rationale_1",
+      "src_ultron_agents_roles_tester_rationale_18",
+      "src_ultron_agents_roles_tester_rationale_25",
+      "src_ultron_agents_roles_tester_rationale_42",
+      "src_ultron_agents_roles_tester_testeragent",
+      "src_ultron_agents_roles_tester_testeragent_init",
+      "src_ultron_agents_roles_tester_testeragent_test",
+      "src_ultron_agents_roles_tester_testresult",
+      "src_ultron_core_router",
+      "src_ultron_core_router_py_enum",
+      "src_ultron_core_router_py_str",
+      "src_ultron_core_router_rationale_1",
+      "src_ultron_core_router_rationale_27",
+      "src_ultron_core_router_routingcontext",
+      "src_ultron_core_router_routingcontext_post_init",
+      "src_ultron_core_router_taskcomplexity",
+      "src_ultron_output_schemas_codechange",
+      "src_ultron_output_schemas_rationale_18"
+    ],
+    "3": [
+      "project_obsidian_plugins_hermes_console_main_buildxterm",
+      "project_obsidian_plugins_hermes_console_main_g",
+      "project_obsidian_plugins_hermes_console_main_g_attachcustomwheeleventhandler",
+      "project_obsidian_plugins_hermes_console_main_g_blur",
+      "project_obsidian_plugins_hermes_console_main_g_checkproposedapi",
+      "project_obsidian_plugins_hermes_console_main_g_clearcsihandler",
+      "project_obsidian_plugins_hermes_console_main_g_cleardcshandler",
+      "project_obsidian_plugins_hermes_console_main_g_clearerrorhandler",
+      "project_obsidian_plugins_hermes_console_main_g_cleareschandler",
+      "project_obsidian_plugins_hermes_console_main_g_clearexecutehandler",
+      "project_obsidian_plugins_hermes_console_main_g_clearoschandler",
+      "project_obsidian_plugins_hermes_console_main_g_clearprinthandler",
+      "project_obsidian_plugins_hermes_console_main_g_cleartextureatlas",
+      "project_obsidian_plugins_hermes_console_main_g_cols",
+      "project_obsidian_plugins_hermes_console_main_g_decorations",
+      "project_obsidian_plugins_hermes_console_main_g_deregistercharacterjoiner",
+      "project_obsidian_plugins_hermes_console_main_g_element",
+      "project_obsidian_plugins_hermes_console_main_g_getchars",
+      "project_obsidian_plugins_hermes_console_main_g_getcode",
+      "project_obsidian_plugins_hermes_console_main_g_getdecorationsatcell",
+      "project_obsidian_plugins_hermes_console_main_g_getwidth",
+      "project_obsidian_plugins_hermes_console_main_g_identifier",
+      "project_obsidian_plugins_hermes_console_main_g_input",
+      "project_obsidian_plugins_hermes_console_main_g_iscombined",
+      "project_obsidian_plugins_hermes_console_main_g_loadaddon",
+      "project_obsidian_plugins_hermes_console_main_g_markers",
+      "project_obsidian_plugins_hermes_console_main_g_modes",
+      "project_obsidian_plugins_hermes_console_main_g_onbell",
+      "project_obsidian_plugins_hermes_console_main_g_onbinary",
+      "project_obsidian_plugins_hermes_console_main_g_ondata",
+      "project_obsidian_plugins_hermes_console_main_g_onkey",
+      "project_obsidian_plugins_hermes_console_main_g_onscroll",
+      "project_obsidian_plugins_hermes_console_main_g_ontitlechange",
+      "project_obsidian_plugins_hermes_console_main_g_open",
+      "project_obsidian_plugins_hermes_console_main_g_options",
+      "project_obsidian_plugins_hermes_console_main_g_parse",
+      "project_obsidian_plugins_hermes_console_main_g_parser",
+      "project_obsidian_plugins_hermes_console_main_g_paste",
+      "project_obsidian_plugins_hermes_console_main_g_preservestack",
+      "project_obsidian_plugins_hermes_console_main_g_registercharacterjoiner",
+      "project_obsidian_plugins_hermes_console_main_g_registercsihandler",
+      "project_obsidian_plugins_hermes_console_main_g_registerdcshandler",
+      "project_obsidian_plugins_hermes_console_main_g_registerdecoration",
+      "project_obsidian_plugins_hermes_console_main_g_registereschandler",
+      "project_obsidian_plugins_hermes_console_main_g_registerlinkprovider",
+      "project_obsidian_plugins_hermes_console_main_g_registeroschandler",
+      "project_obsidian_plugins_hermes_console_main_g_rows",
+      "project_obsidian_plugins_hermes_console_main_g_scrolltotop",
+      "project_obsidian_plugins_hermes_console_main_g_setcsihandlerfallback",
+      "project_obsidian_plugins_hermes_console_main_g_setdcshandlerfallback",
+      "project_obsidian_plugins_hermes_console_main_g_seterrorhandler",
+      "project_obsidian_plugins_hermes_console_main_g_seteschandlerfallback",
+      "project_obsidian_plugins_hermes_console_main_g_setexecutehandler",
+      "project_obsidian_plugins_hermes_console_main_g_setexecutehandlerfallback",
+      "project_obsidian_plugins_hermes_console_main_g_setfromchardata",
+      "project_obsidian_plugins_hermes_console_main_g_setoschandlerfallback",
+      "project_obsidian_plugins_hermes_console_main_g_setprinthandler",
+      "project_obsidian_plugins_hermes_console_main_g_strings",
+      "project_obsidian_plugins_hermes_console_main_g_textarea",
+      "project_obsidian_plugins_hermes_console_main_g_unicode",
+      "project_obsidian_plugins_hermes_console_main_g_verifypositiveintegers",
+      "project_obsidian_plugins_hermes_console_main_g_write",
+      "project_obsidian_plugins_hermes_console_main_g_writeln"
+    ],
+    "4": [
+      "project_obsidian_plugins_hermes_console_main_o",
+      "project_obsidian_plugins_hermes_console_main_o_bell",
+      "project_obsidian_plugins_hermes_console_main_o_carriagereturn",
+      "project_obsidian_plugins_hermes_console_main_o_constructor",
+      "project_obsidian_plugins_hermes_console_main_o_cursorbackwardtab",
+      "project_obsidian_plugins_hermes_console_main_o_cursorforwardtab",
+      "project_obsidian_plugins_hermes_console_main_o_cursorposition",
+      "project_obsidian_plugins_hermes_console_main_o_devicestatus",
+      "project_obsidian_plugins_hermes_console_main_o_devicestatusprivate",
+      "project_obsidian_plugins_hermes_console_main_o_fullreset",
+      "project_obsidian_plugins_hermes_console_main_o_getattrdata",
+      "project_obsidian_plugins_hermes_console_main_o_hvposition",
+      "project_obsidian_plugins_hermes_console_main_o_index",
+      "project_obsidian_plugins_hermes_console_main_o_is",
+      "project_obsidian_plugins_hermes_console_main_o_keypadapplicationmode",
+      "project_obsidian_plugins_hermes_console_main_o_keypadnumericmode",
+      "project_obsidian_plugins_hermes_console_main_o_logslowresolvingasync",
+      "project_obsidian_plugins_hermes_console_main_o_markrangedirty",
+      "project_obsidian_plugins_hermes_console_main_o_nextline",
+      "project_obsidian_plugins_hermes_console_main_o_parse",
+      "project_obsidian_plugins_hermes_console_main_o_preservestack",
+      "project_obsidian_plugins_hermes_console_main_o_registercsihandler",
+      "project_obsidian_plugins_hermes_console_main_o_registerdcshandler",
+      "project_obsidian_plugins_hermes_console_main_o_registereschandler",
+      "project_obsidian_plugins_hermes_console_main_o_registeroschandler",
+      "project_obsidian_plugins_hermes_console_main_o_requestmode",
+      "project_obsidian_plugins_hermes_console_main_o_requeststatusstring",
+      "project_obsidian_plugins_hermes_console_main_o_resetmode",
+      "project_obsidian_plugins_hermes_console_main_o_restorebgcolor",
+      "project_obsidian_plugins_hermes_console_main_o_restorecursorcolor",
+      "project_obsidian_plugins_hermes_console_main_o_restorefgcolor",
+      "project_obsidian_plugins_hermes_console_main_o_restoreindexedcolor",
+      "project_obsidian_plugins_hermes_console_main_o_selectcharset",
+      "project_obsidian_plugins_hermes_console_main_o_selectdefaultcharset",
+      "project_obsidian_plugins_hermes_console_main_o_selectprotected",
+      "project_obsidian_plugins_hermes_console_main_o_senddeviceattributesprimary",
+      "project_obsidian_plugins_hermes_console_main_o_senddeviceattributessecondary",
+      "project_obsidian_plugins_hermes_console_main_o_setcursorstyle",
+      "project_obsidian_plugins_hermes_console_main_o_setglevel",
+      "project_obsidian_plugins_hermes_console_main_o_seticonname",
+      "project_obsidian_plugins_hermes_console_main_o_setmode",
+      "project_obsidian_plugins_hermes_console_main_o_setorreportbgcolor",
+      "project_obsidian_plugins_hermes_console_main_o_setorreportcursorcolor",
+      "project_obsidian_plugins_hermes_console_main_o_setorreportfgcolor",
+      "project_obsidian_plugins_hermes_console_main_o_setorreportindexedcolor",
+      "project_obsidian_plugins_hermes_console_main_o_setorreportspecialcolor",
+      "project_obsidian_plugins_hermes_console_main_o_settitle",
+      "project_obsidian_plugins_hermes_console_main_o_shiftin",
+      "project_obsidian_plugins_hermes_console_main_o_shiftout",
+      "project_obsidian_plugins_hermes_console_main_o_tab",
+      "project_obsidian_plugins_hermes_console_main_o_tabclear",
+      "project_obsidian_plugins_hermes_console_main_o_tabset",
+      "project_obsidian_plugins_hermes_console_main_o_windowoptions",
+      "project_obsidian_plugins_hermes_console_main_setglevel"
+    ],
+    "5": [
+      "project_obsidian_plugins_hermes_console_main_g_hasselection",
+      "project_obsidian_plugins_hermes_console_main_g_oncursormove",
+      "project_obsidian_plugins_hermes_console_main_g_refresh",
+      "project_obsidian_plugins_hermes_console_main_r_tocolorrgb",
+      "project_obsidian_plugins_hermes_console_main_selectall",
+      "project_obsidian_plugins_hermes_console_main_selectlines",
+      "project_obsidian_plugins_hermes_console_main_v",
+      "project_obsidian_plugins_hermes_console_main_v_attachcustomkeyeventhandler",
+      "project_obsidian_plugins_hermes_console_main_v_attachcustomwheeleventhandler",
+      "project_obsidian_plugins_hermes_console_main_v_blur",
+      "project_obsidian_plugins_hermes_console_main_v_buffer",
+      "project_obsidian_plugins_hermes_console_main_v_cancel",
+      "project_obsidian_plugins_hermes_console_main_v_clear",
+      "project_obsidian_plugins_hermes_console_main_v_clearselection",
+      "project_obsidian_plugins_hermes_console_main_v_cleartextureatlas",
+      "project_obsidian_plugins_hermes_console_main_v_constructor",
+      "project_obsidian_plugins_hermes_console_main_v_createrenderer",
+      "project_obsidian_plugins_hermes_console_main_v_deregistercharacterjoiner",
+      "project_obsidian_plugins_hermes_console_main_v_focus",
+      "project_obsidian_plugins_hermes_console_main_v_getselection",
+      "project_obsidian_plugins_hermes_console_main_v_getselectionposition",
+      "project_obsidian_plugins_hermes_console_main_v_handlecolorevent",
+      "project_obsidian_plugins_hermes_console_main_v_handlescreenreadermodeoptionchange",
+      "project_obsidian_plugins_hermes_console_main_v_handletextareablur",
+      "project_obsidian_plugins_hermes_console_main_v_handletextareafocus",
+      "project_obsidian_plugins_hermes_console_main_v_hasselection",
+      "project_obsidian_plugins_hermes_console_main_v_initglobal",
+      "project_obsidian_plugins_hermes_console_main_v_markers",
+      "project_obsidian_plugins_hermes_console_main_v_ona11ychar",
+      "project_obsidian_plugins_hermes_console_main_v_ona11ytab",
+      "project_obsidian_plugins_hermes_console_main_v_onblur",
+      "project_obsidian_plugins_hermes_console_main_v_onfocus",
+      "project_obsidian_plugins_hermes_console_main_v_onwillopen",
+      "project_obsidian_plugins_hermes_console_main_v_open",
+      "project_obsidian_plugins_hermes_console_main_v_paste",
+      "project_obsidian_plugins_hermes_console_main_v_refresh",
+      "project_obsidian_plugins_hermes_console_main_v_registercharacterjoiner",
+      "project_obsidian_plugins_hermes_console_main_v_registerdecoration",
+      "project_obsidian_plugins_hermes_console_main_v_registerlinkprovider",
+      "project_obsidian_plugins_hermes_console_main_v_registermarker",
+      "project_obsidian_plugins_hermes_console_main_v_reportfocus",
+      "project_obsidian_plugins_hermes_console_main_v_reportwindowsoptions",
+      "project_obsidian_plugins_hermes_console_main_v_reset",
+      "project_obsidian_plugins_hermes_console_main_v_select",
+      "project_obsidian_plugins_hermes_console_main_v_selectall",
+      "project_obsidian_plugins_hermes_console_main_v_setup",
+      "project_obsidian_plugins_hermes_console_main_v_showcursor",
+      "project_obsidian_plugins_hermes_console_main_v_synctextarea",
+      "project_obsidian_plugins_hermes_console_main_y_setup"
+    ],
+    "6": [
+      "project_obsidian_plugins_hermes_console_main_addlinetolink",
+      "project_obsidian_plugins_hermes_console_main_addmarker",
+      "project_obsidian_plugins_hermes_console_main_addoschandler",
+      "project_obsidian_plugins_hermes_console_main_buildautocomplete",
+      "project_obsidian_plugins_hermes_console_main_c",
+      "project_obsidian_plugins_hermes_console_main_c_adddigit",
+      "project_obsidian_plugins_hermes_console_main_c_addparam",
+      "project_obsidian_plugins_hermes_console_main_c_addsubparam",
+      "project_obsidian_plugins_hermes_console_main_c_afterserialize",
+      "project_obsidian_plugins_hermes_console_main_c_beforeserialize",
+      "project_obsidian_plugins_hermes_console_main_c_clone",
+      "project_obsidian_plugins_hermes_console_main_c_ext",
+      "project_obsidian_plugins_hermes_console_main_c_fromarray",
+      "project_obsidian_plugins_hermes_console_main_c_getsubparams",
+      "project_obsidian_plugins_hermes_console_main_c_getsubparamsall",
+      "project_obsidian_plugins_hermes_console_main_c_hassubparams",
+      "project_obsidian_plugins_hermes_console_main_c_isempty",
+      "project_obsidian_plugins_hermes_console_main_c_nextcell",
+      "project_obsidian_plugins_hermes_console_main_c_rowend",
+      "project_obsidian_plugins_hermes_console_main_c_serializestring",
+      "project_obsidian_plugins_hermes_console_main_c_underlinecolor",
+      "project_obsidian_plugins_hermes_console_main_c_underlinestyle",
+      "project_obsidian_plugins_hermes_console_main_c_underlinevariantoffset",
+      "project_obsidian_plugins_hermes_console_main_c_urlid",
+      "project_obsidian_plugins_hermes_console_main_clearallmarkers",
+      "project_obsidian_plugins_hermes_console_main_clearmarkers",
+      "project_obsidian_plugins_hermes_console_main_fn",
+      "project_obsidian_plugins_hermes_console_main_g_dispose",
+      "project_obsidian_plugins_hermes_console_main_g_reset",
+      "project_obsidian_plugins_hermes_console_main_getentryidkey",
+      "project_obsidian_plugins_hermes_console_main_i_dispose",
+      "project_obsidian_plugins_hermes_console_main_installdragdrop",
+      "project_obsidian_plugins_hermes_console_main_jt",
+      "project_obsidian_plugins_hermes_console_main_ondata",
+      "project_obsidian_plugins_hermes_console_main_onexit",
+      "project_obsidian_plugins_hermes_console_main_registerlink",
+      "project_obsidian_plugins_hermes_console_main_registeroschandler",
+      "project_obsidian_plugins_hermes_console_main_removedecoration",
+      "project_obsidian_plugins_hermes_console_main_removemarker",
+      "project_obsidian_plugins_hermes_console_main_removemarkerfromlink",
+      "project_obsidian_plugins_hermes_console_main_setupautoresume",
+      "project_obsidian_plugins_hermes_console_main_setupstartupcommand",
+      "project_obsidian_plugins_hermes_console_main_spawnpty",
+      "project_obsidian_plugins_hermes_console_main_write"
+    ],
+    "7": [
+      "project_obsidian_plugins_hermes_console_main_addrefreshcallback",
+      "project_obsidian_plugins_hermes_console_main_delete",
+      "project_obsidian_plugins_hermes_console_main_foreachbykey",
+      "project_obsidian_plugins_hermes_console_main_getkeyiterator",
+      "project_obsidian_plugins_hermes_console_main_innerrefresh",
+      "project_obsidian_plugins_hermes_console_main_insert",
+      "project_obsidian_plugins_hermes_console_main_r",
+      "project_obsidian_plugins_hermes_console_main_r_beginupdate",
+      "project_obsidian_plugins_hermes_console_main_r_clear",
+      "project_obsidian_plugins_hermes_console_main_r_clone",
+      "project_obsidian_plugins_hermes_console_main_r_endupdate",
+      "project_obsidian_plugins_hermes_console_main_r_get",
+      "project_obsidian_plugins_hermes_console_main_r_getbgcolor",
+      "project_obsidian_plugins_hermes_console_main_r_getfgcolor",
+      "project_obsidian_plugins_hermes_console_main_r_getfgcolormode",
+      "project_obsidian_plugins_hermes_console_main_r_getunderlinecolor",
+      "project_obsidian_plugins_hermes_console_main_r_getunderlinecolormode",
+      "project_obsidian_plugins_hermes_console_main_r_getunderlinestyle",
+      "project_obsidian_plugins_hermes_console_main_r_getunderlinevariantoffset",
+      "project_obsidian_plugins_hermes_console_main_r_handlechange",
+      "project_obsidian_plugins_hermes_console_main_r_handlepossiblechange",
+      "project_obsidian_plugins_hermes_console_main_r_isbgdefault",
+      "project_obsidian_plugins_hermes_console_main_r_isbgpalette",
+      "project_obsidian_plugins_hermes_console_main_r_isbgrgb",
+      "project_obsidian_plugins_hermes_console_main_r_iscellselected",
+      "project_obsidian_plugins_hermes_console_main_r_isfgdefault",
+      "project_obsidian_plugins_hermes_console_main_r_isfgpalette",
+      "project_obsidian_plugins_hermes_console_main_r_isfgrgb",
+      "project_obsidian_plugins_hermes_console_main_r_isprotected",
+      "project_obsidian_plugins_hermes_console_main_r_isunderlinecolordefault",
+      "project_obsidian_plugins_hermes_console_main_r_isunderlinecolorpalette",
+      "project_obsidian_plugins_hermes_console_main_r_isunderlinecolorrgb",
+      "project_obsidian_plugins_hermes_console_main_r_set",
+      "project_obsidian_plugins_hermes_console_main_r_updateextended",
+      "project_obsidian_plugins_hermes_console_main_refresh",
+      "project_obsidian_plugins_hermes_console_main_runrefreshcallbacks",
+      "project_obsidian_plugins_hermes_console_main_search",
+      "project_obsidian_plugins_hermes_console_main_w_gethexcolor",
+      "project_obsidian_plugins_hermes_console_main_w_padstart"
+    ],
+    "8": [
+      "project_obsidian_plugins_hermes_console_main_a_foreach",
+      "project_obsidian_plugins_hermes_console_main_addcallbacks",
+      "project_obsidian_plugins_hermes_console_main_batchedmemorycleanup",
+      "project_obsidian_plugins_hermes_console_main_c_serialize",
+      "project_obsidian_plugins_hermes_console_main_convertviewportcoltocharacterindex",
+      "project_obsidian_plugins_hermes_console_main_getjoinedcharacters",
+      "project_obsidian_plugins_hermes_console_main_getjoinedranges",
+      "project_obsidian_plugins_hermes_console_main_getwordat",
+      "project_obsidian_plugins_hermes_console_main_scroll",
+      "project_obsidian_plugins_hermes_console_main_selecttowordat",
+      "project_obsidian_plugins_hermes_console_main_stringrangestocellranges",
+      "project_obsidian_plugins_hermes_console_main_w",
+      "project_obsidian_plugins_hermes_console_main_w_addcodepointtocell",
+      "project_obsidian_plugins_hermes_console_main_w_afterserialize",
+      "project_obsidian_plugins_hermes_console_main_w_beforeserialize",
+      "project_obsidian_plugins_hermes_console_main_w_cleanupmemory",
+      "project_obsidian_plugins_hermes_console_main_w_copyfrom",
+      "project_obsidian_plugins_hermes_console_main_w_deletecells",
+      "project_obsidian_plugins_hermes_console_main_w_fill",
+      "project_obsidian_plugins_hermes_console_main_w_getbg",
+      "project_obsidian_plugins_hermes_console_main_w_getcodepoint",
+      "project_obsidian_plugins_hermes_console_main_w_getfg",
+      "project_obsidian_plugins_hermes_console_main_w_getstring",
+      "project_obsidian_plugins_hermes_console_main_w_gettrimmedlength",
+      "project_obsidian_plugins_hermes_console_main_w_getwidth",
+      "project_obsidian_plugins_hermes_console_main_w_hascontent",
+      "project_obsidian_plugins_hermes_console_main_w_insertcells",
+      "project_obsidian_plugins_hermes_console_main_w_iscombined",
+      "project_obsidian_plugins_hermes_console_main_w_isprotected",
+      "project_obsidian_plugins_hermes_console_main_w_loadcell",
+      "project_obsidian_plugins_hermes_console_main_w_replacecells",
+      "project_obsidian_plugins_hermes_console_main_w_resize",
+      "project_obsidian_plugins_hermes_console_main_w_rowend",
+      "project_obsidian_plugins_hermes_console_main_w_serializestring",
+      "project_obsidian_plugins_hermes_console_main_w_set",
+      "project_obsidian_plugins_hermes_console_main_w_setcell",
+      "project_obsidian_plugins_hermes_console_main_w_setcellfromcodepoint",
+      "project_obsidian_plugins_hermes_console_main_w_translatetostring"
+    ],
+    "9": [
+      "src_ultron_agents_react_agent_rationale_209",
+      "src_ultron_agents_react_agent_rationale_346",
+      "src_ultron_agents_react_agent_rationale_358",
+      "src_ultron_agents_react_agent_rationale_370",
+      "src_ultron_agents_react_agent_rationale_411",
+      "src_ultron_agents_react_agent_rationale_418",
+      "src_ultron_agents_react_agent_rationale_429",
+      "src_ultron_agents_react_agent_reactagent_format_output_node",
+      "src_ultron_agents_react_agent_reactagent_get_tool_descriptions",
+      "src_ultron_agents_react_agent_reactagent_handle_error_node",
+      "src_ultron_agents_react_agent_reactagent_is_final_response",
+      "src_ultron_agents_react_agent_reactagent_parse_react_output",
+      "src_ultron_agents_react_agent_reactagent_reason_node",
+      "src_ultron_agents_react_agent_reactagent_should_continue",
+      "src_ultron_output_parser",
+      "src_ultron_output_parser_extract_code_changes",
+      "src_ultron_output_parser_parse_structured_output",
+      "src_ultron_output_parser_rationale_1",
+      "src_ultron_output_parser_rationale_16",
+      "src_ultron_output_parser_rationale_53",
+      "src_ultron_output_parser_rationale_75",
+      "src_ultron_output_parser_repair_json",
+      "src_ultron_output_schemas",
+      "src_ultron_output_schemas_agentresponse",
+      "src_ultron_output_schemas_create_answer_response",
+      "src_ultron_output_schemas_create_code_changes_response",
+      "src_ultron_output_schemas_create_error_response",
+      "src_ultron_output_schemas_planresponse",
+      "src_ultron_output_schemas_planstep",
+      "src_ultron_output_schemas_py_basemodel",
+      "src_ultron_output_schemas_py_enum",
+      "src_ultron_output_schemas_py_str",
+      "src_ultron_output_schemas_rationale_1",
+      "src_ultron_output_schemas_rationale_26",
+      "src_ultron_output_schemas_rationale_34",
+      "src_ultron_output_schemas_responsetype",
+      "src_ultron_output_schemas_toolcall",
+      "t"
+    ],
+    "10": [
+      "context",
+      "src_ultron_cli_main",
+      "src_ultron_cli_main_cli",
+      "src_ultron_cli_main_display_response",
+      "src_ultron_cli_main_doctor",
+      "src_ultron_cli_main_handle_slash_command",
+      "src_ultron_cli_main_index",
+      "src_ultron_cli_main_main",
+      "src_ultron_cli_main_providers",
+      "src_ultron_cli_main_py_path",
+      "src_ultron_cli_main_rationale_1",
+      "src_ultron_cli_main_rationale_105",
+      "src_ultron_cli_main_rationale_112",
+      "src_ultron_cli_main_rationale_128",
+      "src_ultron_cli_main_rationale_140",
+      "src_ultron_cli_main_rationale_193",
+      "src_ultron_cli_main_rationale_220",
+      "src_ultron_cli_main_rationale_248",
+      "src_ultron_cli_main_rationale_276",
+      "src_ultron_cli_main_rationale_322",
+      "src_ultron_cli_main_rationale_73",
+      "src_ultron_cli_main_rationale_98",
+      "src_ultron_cli_main_run",
+      "src_ultron_cli_main_run_doctor",
+      "src_ultron_cli_main_run_index",
+      "src_ultron_cli_main_run_interactive",
+      "src_ultron_cli_main_run_providers",
+      "src_ultron_cli_main_run_server",
+      "src_ultron_cli_main_run_single",
+      "src_ultron_cli_main_run_tools",
+      "src_ultron_cli_main_serve",
+      "src_ultron_cli_main_tools",
+      "src_ultron_main",
+      "src_ultron_main_rationale_1",
+      "src_ultron_retrieval_indexer_get_indexer",
+      "src_ultron_retrieval_indexer_rationale_351"
+    ],
+    "11": [
+      "project_obsidian_plugins_hermes_console_main_activateterminal",
+      "project_obsidian_plugins_hermes_console_main_ai",
+      "project_obsidian_plugins_hermes_console_main_allownextworkspaceclose",
+      "project_obsidian_plugins_hermes_console_main_authorizeterminalviewcloses",
+      "project_obsidian_plugins_hermes_console_main_bn",
+      "project_obsidian_plugins_hermes_console_main_closeterminal",
+      "project_obsidian_plugins_hermes_console_main_createnewtab",
+      "project_obsidian_plugins_hermes_console_main_ds",
+      "project_obsidian_plugins_hermes_console_main_et",
+      "project_obsidian_plugins_hermes_console_main_getactivefiledircwd",
+      "project_obsidian_plugins_hermes_console_main_getactiveindex",
+      "project_obsidian_plugins_hermes_console_main_getactivetabmanager",
+      "project_obsidian_plugins_hermes_console_main_getsessions",
+      "project_obsidian_plugins_hermes_console_main_getstate",
+      "project_obsidian_plugins_hermes_console_main_gettabmanager",
+      "project_obsidian_plugins_hermes_console_main_handlehermesconsoleuri",
+      "project_obsidian_plugins_hermes_console_main_ie",
+      "project_obsidian_plugins_hermes_console_main_loadsettings",
+      "project_obsidian_plugins_hermes_console_main_mn",
+      "project_obsidian_plugins_hermes_console_main_navigateterminaltab",
+      "project_obsidian_plugins_hermes_console_main_newtab",
+      "project_obsidian_plugins_hermes_console_main_onchooseitem",
+      "project_obsidian_plugins_hermes_console_main_onload",
+      "project_obsidian_plugins_hermes_console_main_onunload",
+      "project_obsidian_plugins_hermes_console_main_openterminalat",
+      "project_obsidian_plugins_hermes_console_main_openterminalhere",
+      "project_obsidian_plugins_hermes_console_main_openterminalinnewpane",
+      "project_obsidian_plugins_hermes_console_main_savesettings",
+      "project_obsidian_plugins_hermes_console_main_sn",
+      "project_obsidian_plugins_hermes_console_main_toggleterminal",
+      "project_obsidian_plugins_hermes_console_main_updatetheme",
+      "project_obsidian_plugins_hermes_console_main_ut",
+      "project_obsidian_plugins_hermes_console_main_vn"
+    ],
+    "12": [
+      "project_obsidian_plugins_hermes_console_main_a",
+      "project_obsidian_plugins_hermes_console_main_a_activeversion",
+      "project_obsidian_plugins_hermes_console_main_a_cancelcallback",
+      "project_obsidian_plugins_hermes_console_main_a_charproperties",
+      "project_obsidian_plugins_hermes_console_main_a_createdeadline",
+      "project_obsidian_plugins_hermes_console_main_a_createpropertyvalue",
+      "project_obsidian_plugins_hermes_console_main_a_dispose",
+      "project_obsidian_plugins_hermes_console_main_a_extractcharkind",
+      "project_obsidian_plugins_hermes_console_main_a_extractshouldjoin",
+      "project_obsidian_plugins_hermes_console_main_a_get",
+      "project_obsidian_plugins_hermes_console_main_a_getcyclicindex",
+      "project_obsidian_plugins_hermes_console_main_a_getstringcellwidth",
+      "project_obsidian_plugins_hermes_console_main_a_handleuserinput",
+      "project_obsidian_plugins_hermes_console_main_a_has",
+      "project_obsidian_plugins_hermes_console_main_a_id",
+      "project_obsidian_plugins_hermes_console_main_a_innerwrite",
+      "project_obsidian_plugins_hermes_console_main_a_isfull",
+      "project_obsidian_plugins_hermes_console_main_a_length",
+      "project_obsidian_plugins_hermes_console_main_a_maxlength",
+      "project_obsidian_plugins_hermes_console_main_a_pop",
+      "project_obsidian_plugins_hermes_console_main_a_recycle",
+      "project_obsidian_plugins_hermes_console_main_a_requestcallback",
+      "project_obsidian_plugins_hermes_console_main_a_set",
+      "project_obsidian_plugins_hermes_console_main_a_trimstart",
+      "project_obsidian_plugins_hermes_console_main_a_versions",
+      "project_obsidian_plugins_hermes_console_main_a_wcwidth",
+      "project_obsidian_plugins_hermes_console_main_a_write",
+      "project_obsidian_plugins_hermes_console_main_charproperties",
+      "project_obsidian_plugins_hermes_console_main_qi",
+      "project_obsidian_plugins_hermes_console_main_r_getbgcolormode",
+      "project_obsidian_plugins_hermes_console_main_wcwidth"
+    ],
+    "13": [
+      "aimessage",
+      "src_ultron_memory_init",
+      "src_ultron_memory_long_term_longtermmemory",
+      "src_ultron_memory_long_term_longtermmemory_extract_response",
+      "src_ultron_memory_long_term_longtermmemory_list_sessions",
+      "src_ultron_memory_long_term_longtermmemory_load_session",
+      "src_ultron_memory_long_term_longtermmemory_save_session",
+      "src_ultron_memory_long_term_longtermmemory_search_sessions",
+      "src_ultron_memory_long_term_memoryentry",
+      "src_ultron_memory_long_term_py_any",
+      "src_ultron_memory_long_term_rationale_25",
+      "src_ultron_memory_long_term_rationale_33",
+      "src_ultron_memory_long_term_rationale_46",
+      "src_ultron_memory_long_term_rationale_52",
+      "src_ultron_memory_long_term_rationale_60",
+      "src_ultron_memory_long_term_rationale_64",
+      "src_ultron_memory_short_term",
+      "src_ultron_memory_short_term_py_basemessage",
+      "src_ultron_memory_short_term_rationale_1",
+      "src_ultron_memory_short_term_rationale_11",
+      "src_ultron_memory_short_term_rationale_21",
+      "src_ultron_memory_short_term_shorttermmemory",
+      "src_ultron_memory_short_term_shorttermmemory_add_ai_message",
+      "src_ultron_memory_short_term_shorttermmemory_add_message",
+      "src_ultron_memory_short_term_shorttermmemory_add_user_message",
+      "src_ultron_memory_short_term_shorttermmemory_clear",
+      "src_ultron_memory_short_term_shorttermmemory_get_messages",
+      "src_ultron_memory_short_term_shorttermmemory_init",
+      "src_ultron_memory_short_term_shorttermmemory_len"
+    ],
+    "14": [
+      "encoding",
+      "src_ultron_observability_cost_tracker",
+      "src_ultron_observability_cost_tracker_budgetstatus",
+      "src_ultron_observability_cost_tracker_costtracker",
+      "src_ultron_observability_cost_tracker_costtracker_check_budget",
+      "src_ultron_observability_cost_tracker_costtracker_estimate_turn_cost",
+      "src_ultron_observability_cost_tracker_costtracker_get_status",
+      "src_ultron_observability_cost_tracker_costtracker_init",
+      "src_ultron_observability_cost_tracker_costtracker_record_turn_cost",
+      "src_ultron_observability_cost_tracker_get_cost_tracker",
+      "src_ultron_observability_cost_tracker_rationale_1",
+      "src_ultron_observability_cost_tracker_rationale_24",
+      "src_ultron_observability_cost_tracker_rationale_32",
+      "src_ultron_observability_cost_tracker_rationale_41",
+      "src_ultron_observability_cost_tracker_rationale_59",
+      "src_ultron_observability_token_counter",
+      "src_ultron_observability_token_counter_get_token_counter",
+      "src_ultron_observability_token_counter_py_basemessage",
+      "src_ultron_observability_token_counter_rationale_1",
+      "src_ultron_observability_token_counter_rationale_36",
+      "src_ultron_observability_token_counter_sessionusage",
+      "src_ultron_observability_token_counter_tokencounter",
+      "src_ultron_observability_token_counter_tokencounter_count_messages",
+      "src_ultron_observability_token_counter_tokencounter_get_encoder",
+      "src_ultron_observability_token_counter_tokencounter_get_session_summary",
+      "src_ultron_observability_token_counter_tokencounter_init",
+      "src_ultron_observability_token_counter_tokencounter_record_turn",
+      "src_ultron_observability_token_counter_tokenusage",
+      "src_ultron_observability_token_counter_tokenusage_cost_usd"
+    ],
+    "15": [
+      "obsidian_plugins_hermes_agent_main",
+      "obsidian_plugins_hermes_agent_main_ae",
+      "obsidian_plugins_hermes_agent_main_ce",
+      "obsidian_plugins_hermes_agent_main_deleteconversation",
+      "obsidian_plugins_hermes_agent_main_fe",
+      "obsidian_plugins_hermes_agent_main_getconversations",
+      "obsidian_plugins_hermes_agent_main_getdisplaytext",
+      "obsidian_plugins_hermes_agent_main_geticon",
+      "obsidian_plugins_hermes_agent_main_getviewtype",
+      "obsidian_plugins_hermes_agent_main_graphcachepath",
+      "obsidian_plugins_hermes_agent_main_he",
+      "obsidian_plugins_hermes_agent_main_hermeshomecandidates",
+      "obsidian_plugins_hermes_agent_main_historypath",
+      "obsidian_plugins_hermes_agent_main_ke",
+      "obsidian_plugins_hermes_agent_main_le",
+      "obsidian_plugins_hermes_agent_main_loadgraphcache",
+      "obsidian_plugins_hermes_agent_main_loadhistory",
+      "obsidian_plugins_hermes_agent_main_ne",
+      "obsidian_plugins_hermes_agent_main_onclose",
+      "obsidian_plugins_hermes_agent_main_onunload",
+      "obsidian_plugins_hermes_agent_main_pe",
+      "obsidian_plugins_hermes_agent_main_persisthistory",
+      "obsidian_plugins_hermes_agent_main_readhermesmodelconfig",
+      "obsidian_plugins_hermes_agent_main_rendergreeting",
+      "obsidian_plugins_hermes_agent_main_saveconversation",
+      "obsidian_plugins_hermes_agent_main_savegraphcache",
+      "obsidian_plugins_hermes_agent_main_savesettings",
+      "obsidian_plugins_hermes_agent_main_savetabhistory",
+      "obsidian_plugins_hermes_agent_main_te"
+    ],
+    "16": [
+      "project_obsidian_plugins_hermes_console_main_buildobsidiancontextpreviewpayload",
+      "project_obsidian_plugins_hermes_console_main_captureobsidiancontextforsubmit",
+      "project_obsidian_plugins_hermes_console_main_en",
+      "project_obsidian_plugins_hermes_console_main_getactivesession",
+      "project_obsidian_plugins_hermes_console_main_getcandidate",
+      "project_obsidian_plugins_hermes_console_main_gr",
+      "project_obsidian_plugins_hermes_console_main_hi",
+      "project_obsidian_plugins_hermes_console_main_isactivenotecontextenabled",
+      "project_obsidian_plugins_hermes_console_main_ji",
+      "project_obsidian_plugins_hermes_console_main_kr",
+      "project_obsidian_plugins_hermes_console_main_ni",
+      "project_obsidian_plugins_hermes_console_main_nn",
+      "project_obsidian_plugins_hermes_console_main_nt",
+      "project_obsidian_plugins_hermes_console_main_refreshobsidiancontextheaderssoon",
+      "project_obsidian_plugins_hermes_console_main_rememberfromapp",
+      "project_obsidian_plugins_hermes_console_main_rendercontextheader",
+      "project_obsidian_plugins_hermes_console_main_rs",
+      "project_obsidian_plugins_hermes_console_main_setnotecontextenabled",
+      "project_obsidian_plugins_hermes_console_main_ss",
+      "project_obsidian_plugins_hermes_console_main_tn",
+      "project_obsidian_plugins_hermes_console_main_toggleactivenotecontextenabled",
+      "project_obsidian_plugins_hermes_console_main_toggleactiveterminalnotecontext",
+      "project_obsidian_plugins_hermes_console_main_ui",
+      "project_obsidian_plugins_hermes_console_main_updateobsidiancontextheader",
+      "project_obsidian_plugins_hermes_console_main_updateobsidiancontextheaders",
+      "project_obsidian_plugins_hermes_console_main_vi",
+      "project_obsidian_plugins_hermes_console_main_wt",
+      "project_obsidian_plugins_hermes_console_main_zi",
+      "project_obsidian_plugins_hermes_console_main_zt"
+    ],
+    "17": [
+      "project_obsidian_plugins_hermes_console_main_addencoding",
+      "project_obsidian_plugins_hermes_console_main_addprotocol",
+      "project_obsidian_plugins_hermes_console_main_clearliveregion",
+      "project_obsidian_plugins_hermes_console_main_clearrange",
+      "project_obsidian_plugins_hermes_console_main_constructor",
+      "project_obsidian_plugins_hermes_console_main_createaccessibilitytreenode",
+      "project_obsidian_plugins_hermes_console_main_enable",
+      "project_obsidian_plugins_hermes_console_main_handlechar",
+      "project_obsidian_plugins_hermes_console_main_handlecharsizechanged",
+      "project_obsidian_plugins_hermes_console_main_handledevicepixelratiochange",
+      "project_obsidian_plugins_hermes_console_main_handlekey",
+      "project_obsidian_plugins_hermes_console_main_handlelinkhover",
+      "project_obsidian_plugins_hermes_console_main_handlelinkleave",
+      "project_obsidian_plugins_hermes_console_main_handleoptionschanged",
+      "project_obsidian_plugins_hermes_console_main_handleresize",
+      "project_obsidian_plugins_hermes_console_main_handletab",
+      "project_obsidian_plugins_hermes_console_main_handlethemechange",
+      "project_obsidian_plugins_hermes_console_main_injectcss",
+      "project_obsidian_plugins_hermes_console_main_refreshrowdimensions",
+      "project_obsidian_plugins_hermes_console_main_refreshrowelements",
+      "project_obsidian_plugins_hermes_console_main_refreshrows",
+      "project_obsidian_plugins_hermes_console_main_refreshrowsdimensions",
+      "project_obsidian_plugins_hermes_console_main_reject",
+      "project_obsidian_plugins_hermes_console_main_resolve",
+      "project_obsidian_plugins_hermes_console_main_setcellunderline",
+      "project_obsidian_plugins_hermes_console_main_setdefaultspacing",
+      "project_obsidian_plugins_hermes_console_main_updatedimensions",
+      "project_obsidian_plugins_hermes_console_main_updateloglevel"
+    ],
+    "18": [
+      "project_obsidian_plugins_hermes_console_main_b_diffstyle",
+      "project_obsidian_plugins_hermes_console_main_c_constructor",
+      "project_obsidian_plugins_hermes_console_main_r_hasextendedattrs",
+      "project_obsidian_plugins_hermes_console_main_r_isattributedefault",
+      "project_obsidian_plugins_hermes_console_main_r_isblink",
+      "project_obsidian_plugins_hermes_console_main_r_isbold",
+      "project_obsidian_plugins_hermes_console_main_r_isinverse",
+      "project_obsidian_plugins_hermes_console_main_r_isinvisible",
+      "project_obsidian_plugins_hermes_console_main_r_isitalic",
+      "project_obsidian_plugins_hermes_console_main_r_isoverline",
+      "project_obsidian_plugins_hermes_console_main_r_isstrikethrough",
+      "project_obsidian_plugins_hermes_console_main_r_isunderline",
+      "project_obsidian_plugins_hermes_console_main_u",
+      "project_obsidian_plugins_hermes_console_main_u_activatealtbuffer",
+      "project_obsidian_plugins_hermes_console_main_u_activatenormalbuffer",
+      "project_obsidian_plugins_hermes_console_main_u_active",
+      "project_obsidian_plugins_hermes_console_main_u_alt",
+      "project_obsidian_plugins_hermes_console_main_u_alternate",
+      "project_obsidian_plugins_hermes_console_main_u_dpr",
+      "project_obsidian_plugins_hermes_console_main_u_fromchardata",
+      "project_obsidian_plugins_hermes_console_main_u_iscombined",
+      "project_obsidian_plugins_hermes_console_main_u_isfocused",
+      "project_obsidian_plugins_hermes_console_main_u_normal",
+      "project_obsidian_plugins_hermes_console_main_u_reset",
+      "project_obsidian_plugins_hermes_console_main_u_resize",
+      "project_obsidian_plugins_hermes_console_main_u_setfromchardata",
+      "project_obsidian_plugins_hermes_console_main_u_setuptabstops",
+      "project_obsidian_plugins_hermes_console_main_w_diffstyle"
+    ],
+    "19": [
+      "src_ultron_memory_long_term",
+      "src_ultron_memory_long_term_longtermmemory_init",
+      "src_ultron_memory_long_term_rationale_1",
+      "src_ultron_retrieval_indexer",
+      "src_ultron_retrieval_indexer_rationale_1",
+      "src_ultron_tools_filesystem",
+      "src_ultron_tools_filesystem_edit_file_tool",
+      "src_ultron_tools_filesystem_list_dir_tool",
+      "src_ultron_tools_filesystem_rationale_1",
+      "src_ultron_tools_filesystem_rationale_143",
+      "src_ultron_tools_filesystem_rationale_25",
+      "src_ultron_tools_filesystem_rationale_63",
+      "src_ultron_tools_filesystem_rationale_95",
+      "src_ultron_tools_filesystem_read_file_tool",
+      "src_ultron_tools_filesystem_write_file_tool",
+      "src_ultron_tools_git",
+      "src_ultron_tools_git_git_tool",
+      "src_ultron_tools_git_rationale_1",
+      "src_ultron_tools_git_rationale_32",
+      "src_ultron_utils_path",
+      "src_ultron_utils_path_ensure_within_workspace",
+      "src_ultron_utils_path_get_workspace_root",
+      "src_ultron_utils_path_py_path",
+      "src_ultron_utils_path_rationale_1",
+      "src_ultron_utils_path_rationale_11",
+      "src_ultron_utils_path_rationale_23",
+      "src_ultron_utils_path_rationale_39",
+      "src_ultron_utils_path_resolve_path"
+    ],
+    "20": [
+      "src_ultron_retrieval_indexer_codebaseindexer",
+      "src_ultron_retrieval_indexer_codebaseindexer_get_embed_model",
+      "src_ultron_retrieval_indexer_codebaseindexer_get_file_hash",
+      "src_ultron_retrieval_indexer_codebaseindexer_handle_file_change",
+      "src_ultron_retrieval_indexer_codebaseindexer_handle_file_delete",
+      "src_ultron_retrieval_indexer_codebaseindexer_index_files",
+      "src_ultron_retrieval_indexer_codebaseindexer_init",
+      "src_ultron_retrieval_indexer_codebaseindexer_initialize",
+      "src_ultron_retrieval_indexer_codebaseindexer_is_ready",
+      "src_ultron_retrieval_indexer_codebaseindexer_load_file_hashes",
+      "src_ultron_retrieval_indexer_codebaseindexer_load_or_create_index",
+      "src_ultron_retrieval_indexer_codebaseindexer_query",
+      "src_ultron_retrieval_indexer_codebaseindexer_reindex",
+      "src_ultron_retrieval_indexer_codebaseindexer_save_file_hashes",
+      "src_ultron_retrieval_indexer_codebaseindexer_should_index_file",
+      "src_ultron_retrieval_indexer_codebaseindexer_shutdown",
+      "src_ultron_retrieval_indexer_codebaseindexer_start_watcher",
+      "src_ultron_retrieval_indexer_py_path",
+      "src_ultron_retrieval_indexer_rationale_108",
+      "src_ultron_retrieval_indexer_rationale_128",
+      "src_ultron_retrieval_indexer_rationale_193",
+      "src_ultron_retrieval_indexer_rationale_268",
+      "src_ultron_retrieval_indexer_rationale_313",
+      "src_ultron_retrieval_indexer_rationale_34",
+      "src_ultron_retrieval_indexer_rationale_48",
+      "src_ultron_retrieval_indexer_rationale_81",
+      "src_ultron_retrieval_indexer_rationale_91",
+      "src_ultron_retrieval_indexer_searchresult"
+    ],
+    "21": [
+      "project_obsidian_plugins_hermes_console_main_addcsihandler",
+      "project_obsidian_plugins_hermes_console_main_adddcshandler",
+      "project_obsidian_plugins_hermes_console_main_check",
+      "project_obsidian_plugins_hermes_console_main_clearlisteners",
+      "project_obsidian_plugins_hermes_console_main_dispose",
+      "project_obsidian_plugins_hermes_console_main_emitone",
+      "project_obsidian_plugins_hermes_console_main_filter",
+      "project_obsidian_plugins_hermes_console_main_findfirst",
+      "project_obsidian_plugins_hermes_console_main_findlast",
+      "project_obsidian_plugins_hermes_console_main_findlastmonotonous",
+      "project_obsidian_plugins_hermes_console_main_frompromises",
+      "project_obsidian_plugins_hermes_console_main_fs",
+      "project_obsidian_plugins_hermes_console_main_getmostfrequentstack",
+      "project_obsidian_plugins_hermes_console_main_gettrackeddisposables",
+      "project_obsidian_plugins_hermes_console_main_hs",
+      "project_obsidian_plugins_hermes_console_main_l",
+      "project_obsidian_plugins_hermes_console_main_map",
+      "project_obsidian_plugins_hermes_console_main_markasdisposed",
+      "project_obsidian_plugins_hermes_console_main_merge",
+      "project_obsidian_plugins_hermes_console_main_ns",
+      "project_obsidian_plugins_hermes_console_main_p",
+      "project_obsidian_plugins_hermes_console_main_pn",
+      "project_obsidian_plugins_hermes_console_main_registercsihandler",
+      "project_obsidian_plugins_hermes_console_main_registerdcshandler",
+      "project_obsidian_plugins_hermes_console_main_toarray",
+      "project_obsidian_plugins_hermes_console_main_topromise",
+      "project_obsidian_plugins_hermes_console_main_xe"
+    ],
+    "22": [
+      "project_obsidian_plugins_hermes_console_main_ae",
+      "project_obsidian_plugins_hermes_console_main_clearandleak",
+      "project_obsidian_plugins_hermes_console_main_createelement",
+      "project_obsidian_plugins_hermes_console_main_deleteandleak",
+      "project_obsidian_plugins_hermes_console_main_deliver",
+      "project_obsidian_plugins_hermes_console_main_deliverqueue",
+      "project_obsidian_plugins_hermes_console_main_destroylinescache",
+      "project_obsidian_plugins_hermes_console_main_dorefreshdecorations",
+      "project_obsidian_plugins_hermes_console_main_enqueue",
+      "project_obsidian_plugins_hermes_console_main_fi",
+      "project_obsidian_plugins_hermes_console_main_fire",
+      "project_obsidian_plugins_hermes_console_main_getdisposabledata",
+      "project_obsidian_plugins_hermes_console_main_initlinescache",
+      "project_obsidian_plugins_hermes_console_main_isenabled",
+      "project_obsidian_plugins_hermes_console_main_jr",
+      "project_obsidian_plugins_hermes_console_main_markassingleton",
+      "project_obsidian_plugins_hermes_console_main_refreshstyle",
+      "project_obsidian_plugins_hermes_console_main_refreshxposition",
+      "project_obsidian_plugins_hermes_console_main_renderdecoration",
+      "project_obsidian_plugins_hermes_console_main_setenabled",
+      "project_obsidian_plugins_hermes_console_main_setparent",
+      "project_obsidian_plugins_hermes_console_main_toggle",
+      "project_obsidian_plugins_hermes_console_main_trackdisposable",
+      "project_obsidian_plugins_hermes_console_main_updatematches",
+      "project_obsidian_plugins_hermes_console_main_value",
+      "project_obsidian_plugins_hermes_console_main_yi",
+      "project_obsidian_plugins_hermes_console_main_ys"
+    ],
+    "23": [
+      "src_ultron_tools_registry_rationale_115",
+      "src_ultron_tools_registry_rationale_145",
+      "src_ultron_tools_registry_rationale_15",
+      "src_ultron_tools_registry_rationale_166",
+      "src_ultron_tools_registry_rationale_170",
+      "src_ultron_tools_registry_rationale_175",
+      "src_ultron_tools_registry_rationale_189",
+      "src_ultron_tools_registry_rationale_42",
+      "src_ultron_tools_registry_rationale_68",
+      "src_ultron_tools_registry_rationale_76",
+      "src_ultron_tools_registry_rationale_93",
+      "src_ultron_tools_registry_simpletool",
+      "src_ultron_tools_registry_simpletool_ainvoke",
+      "src_ultron_tools_registry_simpletool_extract_schema",
+      "src_ultron_tools_registry_simpletool_init",
+      "src_ultron_tools_registry_simpletool_input_schema",
+      "src_ultron_tools_registry_simpletool_invoke",
+      "src_ultron_tools_registry_toolregistry",
+      "src_ultron_tools_registry_toolregistry_get_all_tools",
+      "src_ultron_tools_registry_toolregistry_get_tool",
+      "src_ultron_tools_registry_toolregistry_get_tools_by_category",
+      "src_ultron_tools_registry_toolregistry_list_tools",
+      "src_ultron_tools_registry_toolregistry_new",
+      "src_ultron_tools_registry_toolregistry_register",
+      "src_ultron_tools_registry_toolregistry_register_from_function",
+      "src_ultron_tools_registry_toolregistry_tools",
+      "src_ultron_tools_registry_toolregistry_unregister"
+    ],
+    "24": [
+      "project_obsidian_plugins_hermes_console_main_add",
+      "project_obsidian_plugins_hermes_console_main_capturesession",
+      "project_obsidian_plugins_hermes_console_main_closetab",
+      "project_obsidian_plugins_hermes_console_main_compositionstart",
+      "project_obsidian_plugins_hermes_console_main_confirmandkilltab",
+      "project_obsidian_plugins_hermes_console_main_createlinkunderlineevent",
+      "project_obsidian_plugins_hermes_console_main_destroyall",
+      "project_obsidian_plugins_hermes_console_main_edittab",
+      "project_obsidian_plugins_hermes_console_main_fireunderlineevent",
+      "project_obsidian_plugins_hermes_console_main_forceclosetab",
+      "project_obsidian_plugins_hermes_console_main_g_select",
+      "project_obsidian_plugins_hermes_console_main_getvisiblesessions",
+      "project_obsidian_plugins_hermes_console_main_gi",
+      "project_obsidian_plugins_hermes_console_main_handlefocus",
+      "project_obsidian_plugins_hermes_console_main_i_constructor",
+      "project_obsidian_plugins_hermes_console_main_kill",
+      "project_obsidian_plugins_hermes_console_main_linkhover",
+      "project_obsidian_plugins_hermes_console_main_linkleave",
+      "project_obsidian_plugins_hermes_console_main_remove",
+      "project_obsidian_plugins_hermes_console_main_rendertabbar",
+      "project_obsidian_plugins_hermes_console_main_serializesessions",
+      "project_obsidian_plugins_hermes_console_main_showtabcontextmenu",
+      "project_obsidian_plugins_hermes_console_main_switchtab",
+      "project_obsidian_plugins_hermes_console_main_switchtoindex",
+      "project_obsidian_plugins_hermes_console_main_teardownsession",
+      "project_obsidian_plugins_hermes_console_main_un"
+    ],
+    "25": [
+      "project_obsidian_plugins_hermes_console_main_g_onlinefeed",
+      "project_obsidian_plugins_hermes_console_main_g_scrolllines",
+      "project_obsidian_plugins_hermes_console_main_handleblur",
+      "project_obsidian_plugins_hermes_console_main_v_scrolllines",
+      "project_obsidian_plugins_hermes_console_main_y",
+      "project_obsidian_plugins_hermes_console_main_y_buffers",
+      "project_obsidian_plugins_hermes_console_main_y_cols",
+      "project_obsidian_plugins_hermes_console_main_y_enablewindowswrappingheuristics",
+      "project_obsidian_plugins_hermes_console_main_y_handlewindowsptyoptionchange",
+      "project_obsidian_plugins_hermes_console_main_y_input",
+      "project_obsidian_plugins_hermes_console_main_y_options",
+      "project_obsidian_plugins_hermes_console_main_y_registercsihandler",
+      "project_obsidian_plugins_hermes_console_main_y_registerdcshandler",
+      "project_obsidian_plugins_hermes_console_main_y_registereschandler",
+      "project_obsidian_plugins_hermes_console_main_y_registeroschandler",
+      "project_obsidian_plugins_hermes_console_main_y_reset",
+      "project_obsidian_plugins_hermes_console_main_y_resize",
+      "project_obsidian_plugins_hermes_console_main_y_rows",
+      "project_obsidian_plugins_hermes_console_main_y_scroll",
+      "project_obsidian_plugins_hermes_console_main_y_scrolllines",
+      "project_obsidian_plugins_hermes_console_main_y_scrollpages",
+      "project_obsidian_plugins_hermes_console_main_y_scrolltobottom",
+      "project_obsidian_plugins_hermes_console_main_y_scrolltoline",
+      "project_obsidian_plugins_hermes_console_main_y_scrolltotop",
+      "project_obsidian_plugins_hermes_console_main_y_write",
+      "project_obsidian_plugins_hermes_console_main_y_writesync"
+    ],
+    "26": [
+      "obsidian_plugins_hermes_agent_main_analyze",
+      "obsidian_plugins_hermes_agent_main_analyze_abortanalyze",
+      "obsidian_plugins_hermes_agent_main_csssize",
+      "obsidian_plugins_hermes_agent_main_e",
+      "obsidian_plugins_hermes_agent_main_fittoview",
+      "obsidian_plugins_hermes_agent_main_gathernotes",
+      "obsidian_plugins_hermes_agent_main_ie",
+      "obsidian_plugins_hermes_agent_main_onopen",
+      "obsidian_plugins_hermes_agent_main_openhistory",
+      "obsidian_plugins_hermes_agent_main_openpluginsettings",
+      "obsidian_plugins_hermes_agent_main_pickworkingfolder",
+      "obsidian_plugins_hermes_agent_main_re",
+      "obsidian_plugins_hermes_agent_main_readthemecolors",
+      "obsidian_plugins_hermes_agent_main_resizecanvas",
+      "obsidian_plugins_hermes_agent_main_runtocompletion",
+      "obsidian_plugins_hermes_agent_main_se",
+      "obsidian_plugins_hermes_agent_main_setgraph",
+      "obsidian_plugins_hermes_agent_main_setstatus",
+      "obsidian_plugins_hermes_agent_main_showthinkingmenu",
+      "obsidian_plugins_hermes_agent_main_titleof",
+      "obsidian_plugins_hermes_agent_main_toggleempty",
+      "obsidian_plugins_hermes_agent_main_tostoredfolder",
+      "project_obsidian_plugins_hermes_console_main_getcoords",
+      "project_obsidian_plugins_hermes_console_main_getmousereportcoords",
+      "project_obsidian_plugins_hermes_console_main_u_window"
+    ],
+    "27": [
+      "src_ultron_agents_multi_agent_multiagentorchestrator",
+      "src_ultron_agents_multi_agent_multiagentorchestrator_build_graph",
+      "src_ultron_agents_multi_agent_multiagentorchestrator_coder_node",
+      "src_ultron_agents_multi_agent_multiagentorchestrator_documenter_node",
+      "src_ultron_agents_multi_agent_multiagentorchestrator_finalize_node",
+      "src_ultron_agents_multi_agent_multiagentorchestrator_planner_node",
+      "src_ultron_agents_multi_agent_multiagentorchestrator_reviewer_node",
+      "src_ultron_agents_multi_agent_multiagentorchestrator_route_after_coder",
+      "src_ultron_agents_multi_agent_multiagentorchestrator_route_after_planner",
+      "src_ultron_agents_multi_agent_multiagentorchestrator_route_after_reviewer",
+      "src_ultron_agents_multi_agent_multiagentorchestrator_route_after_tester",
+      "src_ultron_agents_multi_agent_multiagentorchestrator_run",
+      "src_ultron_agents_multi_agent_multiagentorchestrator_tester_node",
+      "src_ultron_agents_multi_agent_multiagentstate",
+      "src_ultron_agents_multi_agent_py_typeddict",
+      "src_ultron_agents_multi_agent_rationale_24",
+      "src_ultron_agents_multi_agent_rationale_41",
+      "src_ultron_agents_react_agent_agentstate",
+      "src_ultron_agents_react_agent_py_typeddict",
+      "src_ultron_agents_react_agent_rationale_121",
+      "src_ultron_agents_react_agent_rationale_38",
+      "src_ultron_agents_react_agent_reactagent_build_graph",
+      "src_ultron_agents_react_agent_reactagent_default_system_prompt",
+      "src_ultron_agents_react_agent_reactagent_init",
+      "stategraph"
+    ],
+    "28": [
+      "project_obsidian_plugins_hermes_console_main_a_shiftelements",
+      "project_obsidian_plugins_hermes_console_main_computeleakingdisposables",
+      "project_obsidian_plugins_hermes_console_main_getrootparent",
+      "project_obsidian_plugins_hermes_console_main_has",
+      "project_obsidian_plugins_hermes_console_main_o_backspace",
+      "project_obsidian_plugins_hermes_console_main_o_deletechars",
+      "project_obsidian_plugins_hermes_console_main_o_deletecolumns",
+      "project_obsidian_plugins_hermes_console_main_o_deletelines",
+      "project_obsidian_plugins_hermes_console_main_o_eraseattrdata",
+      "project_obsidian_plugins_hermes_console_main_o_erasechars",
+      "project_obsidian_plugins_hermes_console_main_o_eraseinbufferline",
+      "project_obsidian_plugins_hermes_console_main_o_eraseindisplay",
+      "project_obsidian_plugins_hermes_console_main_o_eraseinline",
+      "project_obsidian_plugins_hermes_console_main_o_insertchars",
+      "project_obsidian_plugins_hermes_console_main_o_insertcolumns",
+      "project_obsidian_plugins_hermes_console_main_o_insertlines",
+      "project_obsidian_plugins_hermes_console_main_o_linefeed",
+      "project_obsidian_plugins_hermes_console_main_o_resetbufferline",
+      "project_obsidian_plugins_hermes_console_main_o_restrictcursor",
+      "project_obsidian_plugins_hermes_console_main_o_reverseindex",
+      "project_obsidian_plugins_hermes_console_main_o_scrollleft",
+      "project_obsidian_plugins_hermes_console_main_o_scrollright",
+      "project_obsidian_plugins_hermes_console_main_removeintersectinglinks",
+      "project_obsidian_plugins_hermes_console_main_w_get"
+    ],
+    "29": [
+      "project_obsidian_plugins_hermes_console_main_addmousedownlisteners",
+      "project_obsidian_plugins_hermes_console_main_arecoordsinselection",
+      "project_obsidian_plugins_hermes_console_main_clearselection",
+      "project_obsidian_plugins_hermes_console_main_dragscroll",
+      "project_obsidian_plugins_hermes_console_main_fireeventifselectionchanged",
+      "project_obsidian_plugins_hermes_console_main_fireonselectionchange",
+      "project_obsidian_plugins_hermes_console_main_getmousebuffercoords",
+      "project_obsidian_plugins_hermes_console_main_getwrappedrangeforline",
+      "project_obsidian_plugins_hermes_console_main_handledoubleclick",
+      "project_obsidian_plugins_hermes_console_main_handleincrementalclick",
+      "project_obsidian_plugins_hermes_console_main_handlemousedown",
+      "project_obsidian_plugins_hermes_console_main_handlesingleclick",
+      "project_obsidian_plugins_hermes_console_main_handletripleclick",
+      "project_obsidian_plugins_hermes_console_main_iscellinselection",
+      "project_obsidian_plugins_hermes_console_main_isclickinselection",
+      "project_obsidian_plugins_hermes_console_main_removemousedownlisteners",
+      "project_obsidian_plugins_hermes_console_main_rightclickselect",
+      "project_obsidian_plugins_hermes_console_main_selectlineat",
+      "project_obsidian_plugins_hermes_console_main_selectwordat",
+      "project_obsidian_plugins_hermes_console_main_selectwordatcursor",
+      "project_obsidian_plugins_hermes_console_main_setselection",
+      "project_obsidian_plugins_hermes_console_main_shouldcolumnselect",
+      "project_obsidian_plugins_hermes_console_main_shouldforceselection",
+      "project_obsidian_plugins_hermes_console_main_w_haswidth"
+    ],
+    "30": [
+      "src_ultron_tools_diff_applier",
+      "src_ultron_tools_diff_applier_apply_diff_tool",
+      "src_ultron_tools_diff_applier_check_diff_tool",
+      "src_ultron_tools_diff_applier_rationale_1",
+      "src_ultron_tools_diff_applier_rationale_27",
+      "src_ultron_tools_diff_applier_rationale_78",
+      "src_ultron_tools_init",
+      "src_ultron_tools_init_rationale_1",
+      "src_ultron_tools_registry",
+      "src_ultron_tools_registry_rationale_1",
+      "src_ultron_tools_registry_rationale_206",
+      "src_ultron_tools_registry_tool",
+      "src_ultron_tools_retrieval",
+      "src_ultron_tools_retrieval_codebase_retriever_tool",
+      "src_ultron_tools_retrieval_rationale_1",
+      "src_ultron_tools_retrieval_rationale_21",
+      "src_ultron_tools_shell",
+      "src_ultron_tools_shell_is_command_allowed",
+      "src_ultron_tools_shell_rationale_1",
+      "src_ultron_tools_shell_rationale_30",
+      "src_ultron_tools_shell_rationale_51",
+      "src_ultron_tools_shell_shell_tool"
+    ],
+    "31": [
+      "obsidian_plugins_hermes_agent_main_authheaders",
+      "obsidian_plugins_hermes_agent_main_base",
+      "obsidian_plugins_hermes_agent_main_be",
+      "obsidian_plugins_hermes_agent_main_ee",
+      "obsidian_plugins_hermes_agent_main_getcapabilities",
+      "obsidian_plugins_hermes_agent_main_getmodelinfos",
+      "obsidian_plugins_hermes_agent_main_jsonrequest",
+      "obsidian_plugins_hermes_agent_main_listmodels",
+      "obsidian_plugins_hermes_agent_main_oe",
+      "obsidian_plugins_hermes_agent_main_postrunapproval",
+      "obsidian_plugins_hermes_agent_main_postrunstop",
+      "obsidian_plugins_hermes_agent_main_q",
+      "obsidian_plugins_hermes_agent_main_requester",
+      "obsidian_plugins_hermes_agent_main_sendmessage",
+      "obsidian_plugins_hermes_agent_main_startchat",
+      "obsidian_plugins_hermes_agent_main_startruns",
+      "obsidian_plugins_hermes_agent_main_testconnection",
+      "obsidian_plugins_hermes_agent_main_u",
+      "obsidian_plugins_hermes_agent_main_ve",
+      "obsidian_plugins_hermes_agent_main_workingfolderinstructions",
+      "obsidian_plugins_hermes_agent_main_xe"
+    ],
+    "32": [
+      "project_obsidian_plugins_hermes_console_main_checkinstalled",
+      "project_obsidian_plugins_hermes_console_main_d_flush",
+      "project_obsidian_plugins_hermes_console_main_debug",
+      "project_obsidian_plugins_hermes_console_main_download",
+      "project_obsidian_plugins_hermes_console_main_error",
+      "project_obsidian_plugins_hermes_console_main_evallazyoptionalparams",
+      "project_obsidian_plugins_hermes_console_main_g_clear",
+      "project_obsidian_plugins_hermes_console_main_getplatforminfo",
+      "project_obsidian_plugins_hermes_console_main_getstatus",
+      "project_obsidian_plugins_hermes_console_main_getstatusmessage",
+      "project_obsidian_plugins_hermes_console_main_getversion",
+      "project_obsidian_plugins_hermes_console_main_info",
+      "project_obsidian_plugins_hermes_console_main_log",
+      "project_obsidian_plugins_hermes_console_main_opensettingstab",
+      "project_obsidian_plugins_hermes_console_main_r_constructor",
+      "project_obsidian_plugins_hermes_console_main_r_update",
+      "project_obsidian_plugins_hermes_console_main_renderbinarysection",
+      "project_obsidian_plugins_hermes_console_main_setfont",
+      "project_obsidian_plugins_hermes_console_main_setstatus",
+      "project_obsidian_plugins_hermes_console_main_trace",
+      "project_obsidian_plugins_hermes_console_main_xs"
+    ],
+    "33": [
+      "project_obsidian_plugins_hermes_console_main_a_push",
+      "project_obsidian_plugins_hermes_console_main_addstyle",
+      "project_obsidian_plugins_hermes_console_main_applyminimumcontrast",
+      "project_obsidian_plugins_hermes_console_main_c_computelink",
+      "project_obsidian_plugins_hermes_console_main_c_getwindowedlinestrings",
+      "project_obsidian_plugins_hermes_console_main_c_toarray",
+      "project_obsidian_plugins_hermes_console_main_createinstance",
+      "project_obsidian_plugins_hermes_console_main_createrow",
+      "project_obsidian_plugins_hermes_console_main_g_identtostring",
+      "project_obsidian_plugins_hermes_console_main_getcontrastcache",
+      "project_obsidian_plugins_hermes_console_main_mergeranges",
+      "project_obsidian_plugins_hermes_console_main_r_isdim",
+      "project_obsidian_plugins_hermes_console_main_rn",
+      "project_obsidian_plugins_hermes_console_main_translatebufferlinetostring",
+      "project_obsidian_plugins_hermes_console_main_translatetostring",
+      "project_obsidian_plugins_hermes_console_main_w_getnobgtrimmedlength",
+      "project_obsidian_plugins_hermes_console_main_wi",
+      "project_obsidian_plugins_hermes_console_main_xr",
+      "project_obsidian_plugins_hermes_console_main_yr",
+      "project_obsidian_plugins_hermes_console_main_zr"
+    ],
+    "34": [
+      "obsidian_plugins_hermes_agent_main_activatetab",
+      "obsidian_plugins_hermes_agent_main_activetab",
+      "obsidian_plugins_hermes_agent_main_cleargreeting",
+      "obsidian_plugins_hermes_agent_main_closetab",
+      "obsidian_plugins_hermes_agent_main_createassistantmessage",
+      "obsidian_plugins_hermes_agent_main_me",
+      "obsidian_plugins_hermes_agent_main_newtab",
+      "obsidian_plugins_hermes_agent_main_onsend",
+      "obsidian_plugins_hermes_agent_main_refreshmetabar",
+      "obsidian_plugins_hermes_agent_main_refreshopenviews",
+      "obsidian_plugins_hermes_agent_main_refreshrunningstate",
+      "obsidian_plugins_hermes_agent_main_renderrestoredmessages",
+      "obsidian_plugins_hermes_agent_main_rendertoolevent",
+      "obsidian_plugins_hermes_agent_main_renderusermessage",
+      "obsidian_plugins_hermes_agent_main_restoreconversation",
+      "obsidian_plugins_hermes_agent_main_runturn",
+      "obsidian_plugins_hermes_agent_main_scrolltobottom",
+      "obsidian_plugins_hermes_agent_main_stopactive",
+      "project_obsidian_plugins_hermes_console_main_getactiveterminalview"
+    ],
+    "35": [
+      "project_obsidian_plugins_hermes_console_main_b_nextcell",
+      "project_obsidian_plugins_hermes_console_main_b_rowend",
+      "project_obsidian_plugins_hermes_console_main_buffercolstostringoffset",
+      "project_obsidian_plugins_hermes_console_main_c_mapstridx",
+      "project_obsidian_plugins_hermes_console_main_findinline",
+      "project_obsidian_plugins_hermes_console_main_findnextwithselection",
+      "project_obsidian_plugins_hermes_console_main_findpreviouswithselection",
+      "project_obsidian_plugins_hermes_console_main_g_getaschardata",
+      "project_obsidian_plugins_hermes_console_main_getcell",
+      "project_obsidian_plugins_hermes_console_main_getline",
+      "project_obsidian_plugins_hermes_console_main_ischarwordseparator",
+      "project_obsidian_plugins_hermes_console_main_iswholeword",
+      "project_obsidian_plugins_hermes_console_main_stringlengthtobuffersize",
+      "project_obsidian_plugins_hermes_console_main_translatebufferlinetostringwithwrap",
+      "project_obsidian_plugins_hermes_console_main_u_getaschardata",
+      "project_obsidian_plugins_hermes_console_main_u_getchars",
+      "project_obsidian_plugins_hermes_console_main_u_getcode",
+      "project_obsidian_plugins_hermes_console_main_u_getwidth",
+      "project_obsidian_plugins_hermes_console_main_w_nextcell"
+    ],
+    "36": [
+      "project_obsidian_plugins_hermes_console_main_an",
+      "project_obsidian_plugins_hermes_console_main_clearresults",
+      "project_obsidian_plugins_hermes_console_main_clearselecteddecoration",
+      "project_obsidian_plugins_hermes_console_main_disable",
+      "project_obsidian_plugins_hermes_console_main_g_attachcustomkeyeventhandler",
+      "project_obsidian_plugins_hermes_console_main_g_clearselection",
+      "project_obsidian_plugins_hermes_console_main_handlebufferactivate",
+      "project_obsidian_plugins_hermes_console_main_handletrim",
+      "project_obsidian_plugins_hermes_console_main_installkeyhandler",
+      "project_obsidian_plugins_hermes_console_main_ln",
+      "project_obsidian_plugins_hermes_console_main_mi",
+      "project_obsidian_plugins_hermes_console_main_pi",
+      "project_obsidian_plugins_hermes_console_main_qr",
+      "project_obsidian_plugins_hermes_console_main_reset",
+      "project_obsidian_plugins_hermes_console_main_syncscrollarea",
+      "project_obsidian_plugins_hermes_console_main_unhook",
+      "project_obsidian_plugins_hermes_console_main_ur",
+      "project_obsidian_plugins_hermes_console_main_vr"
+    ],
+    "37": [
+      "obsidian_plugins_hermes_agent_main_constructor",
+      "project_obsidian_plugins_hermes_console_main_display",
+      "project_obsidian_plugins_hermes_console_main_e",
+      "project_obsidian_plugins_hermes_console_main_getnames",
+      "project_obsidian_plugins_hermes_console_main_getplugindir",
+      "project_obsidian_plugins_hermes_console_main_getuserloaderrors",
+      "project_obsidian_plugins_hermes_console_main_load",
+      "project_obsidian_plugins_hermes_console_main_renderaddcolorrow",
+      "project_obsidian_plugins_hermes_console_main_renderappearancesection",
+      "project_obsidian_plugins_hermes_console_main_renderbehaviorsection",
+      "project_obsidian_plugins_hermes_console_main_renderhermessessionssection",
+      "project_obsidian_plugins_hermes_console_main_rendernotificationssection",
+      "project_obsidian_plugins_hermes_console_main_renderpersistencesection",
+      "project_obsidian_plugins_hermes_console_main_rendertabbarsection",
+      "project_obsidian_plugins_hermes_console_main_rendertabcolorrow",
+      "project_obsidian_plugins_hermes_console_main_rendertabcolorssection",
+      "project_obsidian_plugins_hermes_console_main_some"
+    ],
+    "38": [
+      "project_obsidian_plugins_hermes_console_main_announcecharacters",
+      "project_obsidian_plugins_hermes_console_main_createselectionelement",
+      "project_obsidian_plugins_hermes_console_main_foreach",
+      "project_obsidian_plugins_hermes_console_main_g_getselection",
+      "project_obsidian_plugins_hermes_console_main_handleselectionchange",
+      "project_obsidian_plugins_hermes_console_main_handleselectionchanged",
+      "project_obsidian_plugins_hermes_console_main_k",
+      "project_obsidian_plugins_hermes_console_main_renderrows",
+      "project_obsidian_plugins_hermes_console_main_s",
+      "project_obsidian_plugins_hermes_console_main_s_constructor",
+      "project_obsidian_plugins_hermes_console_main_s_evaluate",
+      "project_obsidian_plugins_hermes_console_main_s_filter",
+      "project_obsidian_plugins_hermes_console_main_s_foreach",
+      "project_obsidian_plugins_hermes_console_main_s_latch",
+      "project_obsidian_plugins_hermes_console_main_s_map",
+      "project_obsidian_plugins_hermes_console_main_s_reduce",
+      "project_obsidian_plugins_hermes_console_main_y_constructor"
+    ],
+    "39": [
+      "project_obsidian_plugins_hermes_console_main_applypendingstate",
+      "project_obsidian_plugins_hermes_console_main_applytabbarposition",
+      "project_obsidian_plugins_hermes_console_main_at",
+      "project_obsidian_plugins_hermes_console_main_bs",
+      "project_obsidian_plugins_hermes_console_main_consumeoutputdirty",
+      "project_obsidian_plugins_hermes_console_main_fit",
+      "project_obsidian_plugins_hermes_console_main_fitactive",
+      "project_obsidian_plugins_hermes_console_main_installverticaltabresize",
+      "project_obsidian_plugins_hermes_console_main_installworkspacecloseguard",
+      "project_obsidian_plugins_hermes_console_main_onopen",
+      "project_obsidian_plugins_hermes_console_main_proposedimensions",
+      "project_obsidian_plugins_hermes_console_main_setstate",
+      "project_obsidian_plugins_hermes_console_main_updatetabbarposition",
+      "project_obsidian_plugins_hermes_console_main_us",
+      "project_obsidian_plugins_hermes_console_main_vs",
+      "project_obsidian_plugins_hermes_console_main_wn",
+      "project_obsidian_plugins_hermes_console_main_xi"
+    ],
+    "40": [
+      "project_obsidian_plugins_hermes_console_main_cancelcallback",
+      "project_obsidian_plugins_hermes_console_main_d",
+      "project_obsidian_plugins_hermes_console_main_d_clear",
+      "project_obsidian_plugins_hermes_console_main_d_enqueue",
+      "project_obsidian_plugins_hermes_console_main_d_process",
+      "project_obsidian_plugins_hermes_console_main_d_registerlinkprovider",
+      "project_obsidian_plugins_hermes_console_main_d_start",
+      "project_obsidian_plugins_hermes_console_main_end",
+      "project_obsidian_plugins_hermes_console_main_get",
+      "project_obsidian_plugins_hermes_console_main_measure",
+      "project_obsidian_plugins_hermes_console_main_print",
+      "project_obsidian_plugins_hermes_console_main_put",
+      "project_obsidian_plugins_hermes_console_main_requestcallback",
+      "project_obsidian_plugins_hermes_console_main_start",
+      "project_obsidian_plugins_hermes_console_main_timeremaining",
+      "project_obsidian_plugins_hermes_console_main_triggerdataevent",
+      "project_obsidian_plugins_hermes_console_main_warn"
+    ],
+    "41": [
+      "src_ultron_observability_tracer",
+      "src_ultron_observability_tracer_get_tracer",
+      "src_ultron_observability_tracer_init_tracing",
+      "src_ultron_observability_tracer_null_context",
+      "src_ultron_observability_tracer_null_context_enter",
+      "src_ultron_observability_tracer_null_context_exit",
+      "src_ultron_observability_tracer_rationale_1",
+      "src_ultron_observability_tracer_rationale_109",
+      "src_ultron_observability_tracer_rationale_32",
+      "src_ultron_observability_tracer_rationale_51",
+      "src_ultron_observability_tracer_trace_agent_step",
+      "src_ultron_observability_tracer_traceevent",
+      "src_ultron_observability_tracer_tracer",
+      "src_ultron_observability_tracer_tracer_clear",
+      "src_ultron_observability_tracer_tracer_get_traces",
+      "src_ultron_observability_tracer_tracer_init",
+      "src_ultron_observability_tracer_tracer_trace"
+    ],
+    "42": [
+      "project_obsidian_plugins_hermes_console_main_activate",
+      "project_obsidian_plugins_hermes_console_main_be",
+      "project_obsidian_plugins_hermes_console_main_event",
+      "project_obsidian_plugins_hermes_console_main_f",
+      "project_obsidian_plugins_hermes_console_main_fireoncanvasresize",
+      "project_obsidian_plugins_hermes_console_main_handlemouseup",
+      "project_obsidian_plugins_hermes_console_main_n",
+      "project_obsidian_plugins_hermes_console_main_providelinks",
+      "project_obsidian_plugins_hermes_console_main_qs",
+      "project_obsidian_plugins_hermes_console_main_register",
+      "project_obsidian_plugins_hermes_console_main_resize",
+      "project_obsidian_plugins_hermes_console_main_settheme",
+      "project_obsidian_plugins_hermes_console_main_t",
+      "project_obsidian_plugins_hermes_console_main_unregister",
+      "project_obsidian_plugins_hermes_console_main_updaterestorecolors",
+      "project_obsidian_plugins_hermes_console_main_w_constructor"
+    ],
+    "43": [
+      "project_obsidian_plugins_hermes_console_main_applyhermeshookstatus",
+      "project_obsidian_plugins_hermes_console_main_applystyles",
+      "project_obsidian_plugins_hermes_console_main_clear",
+      "project_obsidian_plugins_hermes_console_main_clearhighlightdecorations",
+      "project_obsidian_plugins_hermes_console_main_cn",
+      "project_obsidian_plugins_hermes_console_main_createactivedecoration",
+      "project_obsidian_plugins_hermes_console_main_createhighlightdecorations",
+      "project_obsidian_plugins_hermes_console_main_createresultdecorations",
+      "project_obsidian_plugins_hermes_console_main_getcorrectbufferlength",
+      "project_obsidian_plugins_hermes_console_main_is",
+      "project_obsidian_plugins_hermes_console_main_le",
+      "project_obsidian_plugins_hermes_console_main_notifyhermesidleinbackground",
+      "project_obsidian_plugins_hermes_console_main_sethermesbusy",
+      "project_obsidian_plugins_hermes_console_main_setuphermeshookstatuswatcher",
+      "project_obsidian_plugins_hermes_console_main_stop",
+      "project_obsidian_plugins_hermes_console_main_storedecoration"
+    ],
+    "44": [
+      "project_obsidian_plugins_hermes_console_main_a_constructor",
+      "project_obsidian_plugins_hermes_console_main_a_register",
+      "project_obsidian_plugins_hermes_console_main_d_constructor",
+      "project_obsidian_plugins_hermes_console_main_g_buffer",
+      "project_obsidian_plugins_hermes_console_main_queuerefresh",
+      "project_obsidian_plugins_hermes_console_main_refreshcanvasdimensions",
+      "project_obsidian_plugins_hermes_console_main_refreshcolorzonepadding",
+      "project_obsidian_plugins_hermes_console_main_refreshdecorations",
+      "project_obsidian_plugins_hermes_console_main_refreshdrawconstants",
+      "project_obsidian_plugins_hermes_console_main_refreshdrawheightconstants",
+      "project_obsidian_plugins_hermes_console_main_registerbufferchangelisteners",
+      "project_obsidian_plugins_hermes_console_main_registerdecorationlisteners",
+      "project_obsidian_plugins_hermes_console_main_registerdimensionchangelisteners",
+      "project_obsidian_plugins_hermes_console_main_rendercolorzone",
+      "project_obsidian_plugins_hermes_console_main_y_onscroll"
+    ],
+    "45": [
+      "project_obsidian_plugins_hermes_console_main_b",
+      "project_obsidian_plugins_hermes_console_main_b_add",
+      "project_obsidian_plugins_hermes_console_main_b_addmany",
+      "project_obsidian_plugins_hermes_console_main_b_beforeserialize",
+      "project_obsidian_plugins_hermes_console_main_b_clearlistener",
+      "project_obsidian_plugins_hermes_console_main_b_constructor",
+      "project_obsidian_plugins_hermes_console_main_b_sanitizeandvalidateoption",
+      "project_obsidian_plugins_hermes_console_main_b_serializestring",
+      "project_obsidian_plugins_hermes_console_main_b_setdefault",
+      "project_obsidian_plugins_hermes_console_main_b_setdprandfireifdiffers",
+      "project_obsidian_plugins_hermes_console_main_b_setupoptions",
+      "project_obsidian_plugins_hermes_console_main_b_setwindow",
+      "project_obsidian_plugins_hermes_console_main_b_setwindowresizelistener",
+      "project_obsidian_plugins_hermes_console_main_b_updatedpr",
+      "project_obsidian_plugins_hermes_console_main_m"
+    ],
+    "46": [
+      "basesettings",
+      "src_ultron_core_config",
+      "src_ultron_core_config_find_env_file",
+      "src_ultron_core_config_get_settings",
+      "src_ultron_core_config_load_config",
+      "src_ultron_core_config_rationale_1",
+      "src_ultron_core_config_rationale_107",
+      "src_ultron_core_config_rationale_116",
+      "src_ultron_core_config_rationale_124",
+      "src_ultron_core_config_rationale_15",
+      "src_ultron_core_config_rationale_30",
+      "src_ultron_core_config_settings",
+      "src_ultron_core_config_settingsproxy",
+      "src_ultron_core_config_settingsproxy_getattr"
+    ],
+    "47": [
+      "project_obsidian_plugins_hermes_console_main_cancel",
+      "project_obsidian_plugins_hermes_console_main_g_focus",
+      "project_obsidian_plugins_hermes_console_main_g_onrender",
+      "project_obsidian_plugins_hermes_console_main_g_scrolltobottom",
+      "project_obsidian_plugins_hermes_console_main_g_selectall",
+      "project_obsidian_plugins_hermes_console_main_handleboundaryfocus",
+      "project_obsidian_plugins_hermes_console_main_v_bindkeys",
+      "project_obsidian_plugins_hermes_console_main_v_bindmouse",
+      "project_obsidian_plugins_hermes_console_main_v_inputevent",
+      "project_obsidian_plugins_hermes_console_main_v_isthirdlevelshift",
+      "project_obsidian_plugins_hermes_console_main_v_keydown",
+      "project_obsidian_plugins_hermes_console_main_v_keypress",
+      "project_obsidian_plugins_hermes_console_main_v_keyup",
+      "project_obsidian_plugins_hermes_console_main_v_updatecursorstyle"
+    ],
+    "48": [
+      "src_ultron_core_providers_ollama_ollamaprovider",
+      "src_ultron_core_providers_ollama_ollamaprovider_available_models",
+      "src_ultron_core_providers_ollama_ollamaprovider_create_chat_model",
+      "src_ultron_core_providers_ollama_ollamaprovider_discover_models",
+      "src_ultron_core_providers_ollama_ollamaprovider_estimate_tokens",
+      "src_ultron_core_providers_ollama_ollamaprovider_health_check",
+      "src_ultron_core_providers_ollama_ollamaprovider_init",
+      "src_ultron_core_providers_ollama_ollamaprovider_provider_type",
+      "src_ultron_core_providers_ollama_ollamaprovider_refresh_models",
+      "src_ultron_core_providers_ollama_py_basechatmodel",
+      "src_ultron_core_providers_ollama_py_basemessage",
+      "src_ultron_core_providers_ollama_rationale_19",
+      "src_ultron_core_providers_ollama_rationale_60",
+      "src_ultron_core_providers_ollama_rationale_93"
+    ],
+    "49": [
+      "c_users_vinot_downloads_ultron_project_obsidian_plugins_hermes_console_main",
+      "project_obsidian_plugins_hermes_console_main_askforlink",
+      "project_obsidian_plugins_hermes_console_main_checklinkproviderresult",
+      "project_obsidian_plugins_hermes_console_main_clearcurrentlink",
+      "project_obsidian_plugins_hermes_console_main_entries",
+      "project_obsidian_plugins_hermes_console_main_g_foreachdecorationatcell",
+      "project_obsidian_plugins_hermes_console_main_getmouseeventscrollamount",
+      "project_obsidian_plugins_hermes_console_main_handlehover",
+      "project_obsidian_plugins_hermes_console_main_handlemousemove",
+      "project_obsidian_plugins_hermes_console_main_handlenewlink",
+      "project_obsidian_plugins_hermes_console_main_linkatposition",
+      "project_obsidian_plugins_hermes_console_main_positionfrommouseevent",
+      "project_obsidian_plugins_hermes_console_main_selectiontext"
+    ],
+    "50": [
+      "obsidian_plugins_hermes_agent_main_draw",
+      "obsidian_plugins_hermes_agent_main_drawhoverlabels",
+      "obsidian_plugins_hermes_agent_main_hittest",
+      "obsidian_plugins_hermes_agent_main_localpos",
+      "obsidian_plugins_hermes_agent_main_loop",
+      "obsidian_plugins_hermes_agent_main_opennote",
+      "obsidian_plugins_hermes_agent_main_radius",
+      "obsidian_plugins_hermes_agent_main_registerinteraction",
+      "obsidian_plugins_hermes_agent_main_reheat",
+      "obsidian_plugins_hermes_agent_main_sx",
+      "obsidian_plugins_hermes_agent_main_sy",
+      "obsidian_plugins_hermes_agent_main_wx",
+      "obsidian_plugins_hermes_agent_main_wy"
+    ],
+    "51": [
+      "project_obsidian_plugins_hermes_console_main_c_reset",
+      "project_obsidian_plugins_hermes_console_main_g_checkreadonlyoptions",
+      "project_obsidian_plugins_hermes_console_main_g_constructor",
+      "project_obsidian_plugins_hermes_console_main_g_registermarker",
+      "project_obsidian_plugins_hermes_console_main_g_resize",
+      "project_obsidian_plugins_hermes_console_main_g_scrollpages",
+      "project_obsidian_plugins_hermes_console_main_g_scrolltoline",
+      "project_obsidian_plugins_hermes_console_main_g_selectlines",
+      "project_obsidian_plugins_hermes_console_main_g_verifyintegers",
+      "project_obsidian_plugins_hermes_console_main_hook",
+      "project_obsidian_plugins_hermes_console_main_u_constructor",
+      "project_obsidian_plugins_hermes_console_main_v_resize",
+      "project_obsidian_plugins_hermes_console_main_v_selectlines"
+    ],
+    "52": [
+      "project_obsidian_plugins_hermes_console_main_o_charattributes",
+      "project_obsidian_plugins_hermes_console_main_o_createhyperlink",
+      "project_obsidian_plugins_hermes_console_main_o_extractcolor",
+      "project_obsidian_plugins_hermes_console_main_o_finishhyperlink",
+      "project_obsidian_plugins_hermes_console_main_o_processsgr0",
+      "project_obsidian_plugins_hermes_console_main_o_processunderline",
+      "project_obsidian_plugins_hermes_console_main_o_reset",
+      "project_obsidian_plugins_hermes_console_main_o_sethyperlink",
+      "project_obsidian_plugins_hermes_console_main_o_softreset",
+      "project_obsidian_plugins_hermes_console_main_o_updateattrcolor",
+      "project_obsidian_plugins_hermes_console_main_r_fromcolorrgb",
+      "project_obsidian_plugins_hermes_console_main_w_clone"
+    ],
+    "53": [
+      "project_obsidian_plugins_hermes_console_main_a_writesync",
+      "project_obsidian_plugins_hermes_console_main_b_onmultipleoptionchange",
+      "project_obsidian_plugins_hermes_console_main_b_onspecificoptionchange",
+      "project_obsidian_plugins_hermes_console_main_cleartextureatlas",
+      "project_obsidian_plugins_hermes_console_main_fullrefresh",
+      "project_obsidian_plugins_hermes_console_main_i",
+      "project_obsidian_plugins_hermes_console_main_i_backgroundcolorrgb",
+      "project_obsidian_plugins_hermes_console_main_i_foregroundcolorrgb",
+      "project_obsidian_plugins_hermes_console_main_i_isdisposed",
+      "project_obsidian_plugins_hermes_console_main_setrenderer",
+      "project_obsidian_plugins_hermes_console_main_triggerbinaryevent"
+    ],
+    "54": [
+      "obsidian_plugins_hermes_agent_main_activategraphview",
+      "obsidian_plugins_hermes_agent_main_activateview",
+      "obsidian_plugins_hermes_agent_main_analyzefromcommand",
+      "obsidian_plugins_hermes_agent_main_getactivemarkdownview",
+      "obsidian_plugins_hermes_agent_main_loadsettings",
+      "obsidian_plugins_hermes_agent_main_onload",
+      "obsidian_plugins_hermes_agent_main_sendnote",
+      "obsidian_plugins_hermes_agent_main_sendselection",
+      "obsidian_plugins_hermes_agent_main_submitprompt",
+      "obsidian_plugins_hermes_agent_main_z"
+    ],
+    "55": [
+      "project_obsidian_plugins_hermes_console_main_applyscrollmodifier",
+      "project_obsidian_plugins_hermes_console_main_bubblescroll",
+      "project_obsidian_plugins_hermes_console_main_clearsmoothscrollstate",
+      "project_obsidian_plugins_hermes_console_main_getlinesscrolled",
+      "project_obsidian_plugins_hermes_console_main_getpixelsscrolled",
+      "project_obsidian_plugins_hermes_console_main_handletouchmove",
+      "project_obsidian_plugins_hermes_console_main_handlewheel",
+      "project_obsidian_plugins_hermes_console_main_scrolllines",
+      "project_obsidian_plugins_hermes_console_main_smoothscroll",
+      "project_obsidian_plugins_hermes_console_main_smoothscrollpercent"
+    ],
+    "56": [
+      "project_obsidian_plugins_hermes_console_main_buildsearchoverlay",
+      "project_obsidian_plugins_hermes_console_main_cleardecorations",
+      "project_obsidian_plugins_hermes_console_main_findnext",
+      "project_obsidian_plugins_hermes_console_main_findnextandselect",
+      "project_obsidian_plugins_hermes_console_main_findprevious",
+      "project_obsidian_plugins_hermes_console_main_findpreviousandselect",
+      "project_obsidian_plugins_hermes_console_main_fireresults",
+      "project_obsidian_plugins_hermes_console_main_highlightallmatches",
+      "project_obsidian_plugins_hermes_console_main_ondidchangeresults",
+      "project_obsidian_plugins_hermes_console_main_selectresult"
+    ],
+    "57": [
+      "project_obsidian_plugins_hermes_console_main_di",
+      "project_obsidian_plugins_hermes_console_main_dn",
+      "project_obsidian_plugins_hermes_console_main_find",
+      "project_obsidian_plugins_hermes_console_main_hn",
+      "project_obsidian_plugins_hermes_console_main_ht",
+      "project_obsidian_plugins_hermes_console_main_mt",
+      "project_obsidian_plugins_hermes_console_main_re",
+      "project_obsidian_plugins_hermes_console_main_ri",
+      "project_obsidian_plugins_hermes_console_main_updatebackgroundcolor",
+      "project_obsidian_plugins_hermes_console_main_updateterminalbackgrounds"
+    ],
+    "58": [
+      "project_obsidian_plugins_hermes_console_main_o_charposabsolute",
+      "project_obsidian_plugins_hermes_console_main_o_cursorcharabsolute",
+      "project_obsidian_plugins_hermes_console_main_o_lineposabsolute",
+      "project_obsidian_plugins_hermes_console_main_o_resetmodeprivate",
+      "project_obsidian_plugins_hermes_console_main_o_restorecursor",
+      "project_obsidian_plugins_hermes_console_main_o_savecursor",
+      "project_obsidian_plugins_hermes_console_main_o_screenalignmentpattern",
+      "project_obsidian_plugins_hermes_console_main_o_setcursor",
+      "project_obsidian_plugins_hermes_console_main_o_setmodeprivate",
+      "project_obsidian_plugins_hermes_console_main_o_setscrollregion"
+    ],
+    "59": [
+      "src_ultron_core_router_modelrouter",
+      "src_ultron_core_router_modelrouter_estimate_turn_cost",
+      "src_ultron_core_router_modelrouter_init",
+      "src_ultron_core_router_modelrouter_route",
+      "src_ultron_core_router_modelrouter_score_model",
+      "src_ultron_core_router_modelrouter_set_cost_tracker",
+      "src_ultron_core_router_rationale_162",
+      "src_ultron_core_router_rationale_198",
+      "src_ultron_core_router_rationale_52",
+      "src_ultron_core_router_rationale_82"
+    ],
+    "60": [
+      "obsidian_plugins_hermes_agent_manifest",
+      "obsidian_plugins_hermes_agent_manifest_author",
+      "obsidian_plugins_hermes_agent_manifest_authorurl",
+      "obsidian_plugins_hermes_agent_manifest_description",
+      "obsidian_plugins_hermes_agent_manifest_id",
+      "obsidian_plugins_hermes_agent_manifest_isdesktoponly",
+      "obsidian_plugins_hermes_agent_manifest_minappversion",
+      "obsidian_plugins_hermes_agent_manifest_name",
+      "obsidian_plugins_hermes_agent_manifest_version"
+    ],
+    "61": [
+      "project_obsidian_plugins_hermes_console_main_o_cursorbackward",
+      "project_obsidian_plugins_hermes_console_main_o_cursordown",
+      "project_obsidian_plugins_hermes_console_main_o_cursorforward",
+      "project_obsidian_plugins_hermes_console_main_o_cursornextline",
+      "project_obsidian_plugins_hermes_console_main_o_cursorprecedingline",
+      "project_obsidian_plugins_hermes_console_main_o_cursorup",
+      "project_obsidian_plugins_hermes_console_main_o_hpositionrelative",
+      "project_obsidian_plugins_hermes_console_main_o_movecursor",
+      "project_obsidian_plugins_hermes_console_main_o_vpositionrelative"
+    ],
+    "62": [
+      "project_obsidian_plugins_hermes_console_main_br",
+      "project_obsidian_plugins_hermes_console_main_ir",
+      "project_obsidian_plugins_hermes_console_main_ki",
+      "project_obsidian_plugins_hermes_console_main_mr",
+      "project_obsidian_plugins_hermes_console_main_or",
+      "project_obsidian_plugins_hermes_console_main_se",
+      "project_obsidian_plugins_hermes_console_main_spawn",
+      "project_obsidian_plugins_hermes_console_main_ti"
+    ],
+    "63": [
+      "project_obsidian_plugins_hermes_console_main_fillviewportrows",
+      "project_obsidian_plugins_hermes_console_main_getblankline",
+      "project_obsidian_plugins_hermes_console_main_getnullcell",
+      "project_obsidian_plugins_hermes_console_main_reflow",
+      "project_obsidian_plugins_hermes_console_main_reflowlarger",
+      "project_obsidian_plugins_hermes_console_main_reflowlargeradjustviewport",
+      "project_obsidian_plugins_hermes_console_main_reflowsmaller",
+      "project_obsidian_plugins_hermes_console_main_w_copycellsfrom"
+    ],
+    "64": [
+      "project_obsidian_plugins_hermes_console_manifest",
+      "project_obsidian_plugins_hermes_console_manifest_author",
+      "project_obsidian_plugins_hermes_console_manifest_description",
+      "project_obsidian_plugins_hermes_console_manifest_id",
+      "project_obsidian_plugins_hermes_console_manifest_isdesktoponly",
+      "project_obsidian_plugins_hermes_console_manifest_minappversion",
+      "project_obsidian_plugins_hermes_console_manifest_name",
+      "project_obsidian_plugins_hermes_console_manifest_version"
+    ],
+    "65": [
+      "project_obsidian_plugins_hermes_console_main_g_getselectionposition",
+      "project_obsidian_plugins_hermes_console_main_serialize",
+      "project_obsidian_plugins_hermes_console_main_serializeashtml",
+      "project_obsidian_plugins_hermes_console_main_serializebufferashtml",
+      "project_obsidian_plugins_hermes_console_main_serializebufferbyrange",
+      "project_obsidian_plugins_hermes_console_main_serializebufferbyscrollback",
+      "project_obsidian_plugins_hermes_console_main_serializemodes"
+    ],
+    "66": [
+      "src_ultron_agents_react_agent_rationale_285",
+      "src_ultron_agents_react_agent_reactagent_execute_tool_node",
+      "src_ultron_utils_validation",
+      "src_ultron_utils_validation_py_any",
+      "src_ultron_utils_validation_rationale_1",
+      "src_ultron_utils_validation_rationale_9",
+      "src_ultron_utils_validation_validate_tool_call"
+    ],
+    "67": [
+      "obsidian_plugins_hermes_agent_main_b",
+      "obsidian_plugins_hermes_agent_main_f",
+      "obsidian_plugins_hermes_agent_main_getvaultbasepath",
+      "obsidian_plugins_hermes_agent_main_we",
+      "obsidian_plugins_hermes_agent_main_workingfolderpath",
+      "obsidian_plugins_hermes_agent_main_ye"
+    ],
+    "68": [
+      "project_obsidian_plugins_hermes_console_main_createtab",
+      "project_obsidian_plugins_hermes_console_main_es",
+      "project_obsidian_plugins_hermes_console_main_g_onresize",
+      "project_obsidian_plugins_hermes_console_main_g_onselectionchange",
+      "project_obsidian_plugins_hermes_console_main_g_onwriteparsed",
+      "project_obsidian_plugins_hermes_console_main_ts"
+    ],
+    "69": [
+      "install_ps1_install",
+      "install_write_err",
+      "install_write_ok",
+      "install_write_step",
+      "install_write_warn"
+    ],
+    "70": [
+      "obsidian_plugins_hermes_agent_main_j",
+      "obsidian_plugins_hermes_agent_main_loadresolvedmodel",
+      "obsidian_plugins_hermes_agent_main_reloadmodelinviews",
+      "obsidian_plugins_hermes_agent_main_resolveactivemodel"
+    ],
+    "71": [
+      "project_obsidian_plugins_hermes_console_main_a_extractwidth",
+      "project_obsidian_plugins_hermes_console_main_o_getcurrentlinkid",
+      "project_obsidian_plugins_hermes_console_main_o_print",
+      "project_obsidian_plugins_hermes_console_main_o_repeatprecedingcharacter"
+    ],
+    "72": [
+      "project_obsidian_plugins_hermes_console_main_a_splice",
+      "project_obsidian_plugins_hermes_console_main_o_scrolldown",
+      "project_obsidian_plugins_hermes_console_main_o_scrollup",
+      "project_obsidian_plugins_hermes_console_main_registerhandler"
+    ],
+    "73": [
+      "project_obsidian_plugins_hermes_console_main_g_validateandset",
+      "project_obsidian_plugins_hermes_console_main_i_measure",
+      "project_obsidian_plugins_hermes_console_main_o_measure",
+      "project_obsidian_plugins_hermes_console_main_v_afterresize"
+    ],
+    "74": [
+      "src_ultron_agents_react_agent_py_basemessage",
+      "src_ultron_agents_react_agent_rationale_155",
+      "src_ultron_agents_react_agent_reactagent_estimate_tokens",
+      "src_ultron_agents_react_agent_reactagent_route_model_node"
+    ],
+    "75": [
+      "src_ultron_core_providers_llmprovider_estimate_tokens",
+      "src_ultron_core_providers_py_basemessage",
+      "src_ultron_core_providers_rationale_100"
+    ],
+    "76": [
+      "src_ultron_core_providers_nim_nvidianimprovider_estimate_tokens",
+      "src_ultron_core_providers_nim_py_basemessage",
+      "src_ultron_core_providers_nim_rationale_202"
+    ],
+    "77": [
+      "install_sh__entry",
+      "install_sh_install"
+    ],
+    "78": [
+      "project_obsidian_app",
+      "project_obsidian_app_newfilelocation"
+    ],
+    "79": [
+      "scripts_build_executable",
+      "scripts_build_executable_build"
+    ],
+    "80": [
+      "src_ultron_init",
+      "src_ultron_init_rationale_1"
+    ],
+    "81": [
+      "agents____"
+    ],
+    "82": [
+      "agents_adding_a_new_provider"
+    ],
+    "83": [
+      "agents_adding_a_new_tool"
+    ],
+    "84": [
+      "agents_architecture"
+    ],
+    "85": [
+      "agents_common_tasks"
+    ],
+    "86": [
+      "agents_core_components"
+    ],
+    "87": [
+      "agents_debugging_tips"
+    ],
+    "88": [
+      "agents_file_structure"
+    ],
+    "89": [
+      "agents_gotchas"
+    ],
+    "90": [
+      "agents_key_patterns"
+    ],
+    "91": [
+      "agents_lint"
+    ],
+    "92": [
+      "agents_llm_outputs:"
+    ],
+    "93": [
+      "agents_parse_with__parse_react_output()"
+    ],
+    "94": [
+      "agents_release_checklist"
+    ],
+    "95": [
+      "agents_run_all_tests"
+    ],
+    "96": [
+      "agents_run_specific_test"
+    ],
+    "97": [
+      "agents_src_ultron_core_providers_custom_py"
+    ],
+    "98": [
+      "agents_src_ultron_tools_my_tool_py"
+    ],
+    "99": [
+      "agents_stack"
+    ],
+    "100": [
+      "agents_testing"
+    ],
+    "101": [
+      "agents_ultron_development_guidelines"
+    ],
+    "102": [
+      "changelog_[1_0_0]___2026_07_14"
+    ],
+    "103": [
+      "changelog_added"
+    ],
+    "104": [
+      "changelog_changelog"
+    ],
+    "105": [
+      "changelog_known_issues"
+    ],
+    "106": [
+      "changelog_technical_details"
+    ],
+    "107": [
+      "changelog_version_format"
+    ],
+    "108": [
+      "master_plan_10_1_schemas_(src_ultron_output_schemas_py)"
+    ],
+    "109": [
+      "master_plan_10_2_parser_(src_ultron_output_parser_py)"
+    ],
+    "110": [
+      "master_plan_10__output_schemas_\u2014_structured_output"
+    ],
+    "111": [
+      "master_plan_11_1_tracer_(src_ultron_observability_tracer_py)"
+    ],
+    "112": [
+      "master_plan_11_2_token_counter_(src_ultron_observability_token_counter_py)"
+    ],
+    "113": [
+      "master_plan_11_3_cost_tracker_(src_ultron_observability_cost_tracker_py)"
+    ],
+    "114": [
+      "master_plan_11__observability_&_cost_tracking"
+    ],
+    "115": [
+      "master_plan_12_1_pyinstaller_spec_(packaging_pyinstaller_spec)"
+    ],
+    "116": [
+      "master_plan_12_2_windows_installer_(packaging_ultron_iss)"
+    ],
+    "117": [
+      "master_plan_12_3_build_script_(scripts_build_executable_py)"
+    ],
+    "118": [
+      "master_plan_12__packaging_&_distribution"
+    ],
+    "119": [
+      "master_plan_13_1_unix_installer_(scripts_install_sh)"
+    ],
+    "120": [
+      "master_plan_13_2_windows_installer_(scripts_install_ps1)"
+    ],
+    "121": [
+      "master_plan_13__installation_scripts"
+    ],
+    "122": [
+      "master_plan_14_1_verification_checklist"
+    ],
+    "123": [
+      "master_plan_14_2_unit_tests_(tests_unit_test_providers_py)"
+    ],
+    "124": [
+      "master_plan_14_3_integration_tests_(tests_integration_test_react_agent_py)"
+    ],
+    "125": [
+      "master_plan_14__verification_&_testing"
+    ],
+    "126": [
+      "master_plan_15_1_pre_release_checklist"
+    ],
+    "127": [
+      "master_plan_15_2_release_process"
+    ],
+    "128": [
+      "master_plan_15__deployment_checklist"
+    ],
+    "129": [
+      "master_plan_16_1_adding_a_new_tool"
+    ],
+    "130": [
+      "master_plan_16_2_adding_a_new_provider"
+    ],
+    "131": [
+      "master_plan_16_3_adding_a_new_agent_role"
+    ],
+    "132": [
+      "master_plan_16__extending_ultron"
+    ],
+    "133": [
+      "master_plan_17__troubleshooting"
+    ],
+    "134": [
+      "master_plan_18__summary"
+    ],
+    "135": [
+      "master_plan_1__determine_required_capabilities"
+    ],
+    "136": [
+      "master_plan_1__high_level_architecture"
+    ],
+    "137": [
+      "master_plan_1__update_version_in_pyproject_toml"
+    ],
+    "138": [
+      "master_plan_2__if_provider_forced,_use_only_that_provider"
+    ],
+    "139": [
+      "master_plan_2__tag_release"
+    ],
+    "140": [
+      "master_plan_2__technology_stack_\u2014_locked_versions"
+    ],
+    "141": [
+      "master_plan_3__build_artifacts"
+    ],
+    "142": [
+      "master_plan_3__filter_by_prefer_local"
+    ],
+    "143": [
+      "master_plan_3__project_structure"
+    ],
+    "144": [
+      "master_plan_4_1_provider_interface_(src_ultron_core_providers_py)"
+    ],
+    "145": [
+      "master_plan_4_2_nvidia_nim_provider_implementation_(src_ultron_core_providers_nim_py)"
+    ],
+    "146": [
+      "master_plan_4_3_additional_providers_(anthropic,_openai,_ollama,_groq,_google)"
+    ],
+    "147": [
+      "master_plan_4_4_model_router_\u2014_intelligent_selection_(src_ultron_core_router_py)"
+    ],
+    "148": [
+      "master_plan_4__create_windows_installer"
+    ],
+    "149": [
+      "master_plan_4__find_best_model"
+    ],
+    "150": [
+      "master_plan_4__provider_abstraction_layer_\u2014_critical_component"
+    ],
+    "151": [
+      "master_plan_5_1_react_agent_with_structured_output_(src_ultron_agents_react_agent_py)"
+    ],
+    "152": [
+      "master_plan_5_2_multi_agent_graph_(src_ultron_agents_multi_agent_py)"
+    ],
+    "153": [
+      "master_plan_5__core_agent_implementation"
+    ],
+    "154": [
+      "master_plan_5__upload_to_github_releases"
+    ],
+    "155": [
+      "master_plan_6_1_tool_registry_(src_ultron_tools_registry_py)"
+    ],
+    "156": [
+      "master_plan_6_2_core_tools_implementation"
+    ],
+    "157": [
+      "master_plan_6__tool_system_\u2014_complete_implementation"
+    ],
+    "158": [
+      "master_plan_6__update_install_scripts_with_new_version"
+    ],
+    "159": [
+      "master_plan_7_1_indexer_(src_ultron_retrieval_indexer_py)"
+    ],
+    "160": [
+      "master_plan_7__retrieval_system_\u2014_llamaindex_integration"
+    ],
+    "161": [
+      "master_plan_8_1_main_cli_(src_ultron_cli_main_py)"
+    ],
+    "162": [
+      "master_plan_8_2_package_entry_point_(src_ultron___main___py)"
+    ],
+    "163": [
+      "master_plan_8__cli_entry_point_\u2014_`ultron`_command"
+    ],
+    "164": [
+      "master_plan_9_1_settings_(src_ultron_core_config_py)"
+    ],
+    "165": [
+      "master_plan_9_2_example__env_(__env_example)"
+    ],
+    "166": [
+      "master_plan_9__configuration_system"
+    ],
+    "167": [
+      "master_plan_===_fallback_providers_(optional)_==="
+    ],
+    "168": [
+      "master_plan_===_observability_(langsmith)_==="
+    ],
+    "169": [
+      "master_plan_===_primary_provider:_nvidia_nim_==="
+    ],
+    "170": [
+      "master_plan_add_to_index_incrementally"
+    ],
+    "171": [
+      "master_plan_add_to_path_(user_scope)"
+    ],
+    "172": [
+      "master_plan_add_to_path_if_needed"
+    ],
+    "173": [
+      "master_plan_add_tool_result_to_conversation"
+    ],
+    "174": [
+      "master_plan_agent_behavior"
+    ],
+    "175": [
+      "master_plan_agent_nodes"
+    ],
+    "176": [
+      "master_plan_agent_role_implementations"
+    ],
+    "177": [
+      "master_plan_allowlisted_commands_for_safety"
+    ],
+    "178": [
+      "master_plan_apply_the_diff"
+    ],
+    "179": [
+      "master_plan_auto_register_on_import"
+    ],
+    "180": [
+      "master_plan_auto_registered_via_decorator"
+    ],
+    "181": [
+      "master_plan_autonomous_build_specification_for_a_hybrid_claude_code_+_hermes_agent_cli"
+    ],
+    "182": [
+      "master_plan_bind_tools_for_function_calling"
+    ],
+    "183": [
+      "master_plan_build:_pyinstaller_packaging_pyinstaller_spec"
+    ],
+    "184": [
+      "master_plan_build_prompt_with_system_prompt_+_conversation"
+    ],
+    "185": [
+      "master_plan_capability_match_bonus"
+    ],
+    "186": [
+      "master_plan_check_capability_match"
+    ],
+    "187": [
+      "master_plan_check_context_window"
+    ],
+    "188": [
+      "master_plan_check_cost_budget"
+    ],
+    "189": [
+      "master_plan_check_for_structured_output_(final_response)"
+    ],
+    "190": [
+      "master_plan_check_indexer"
+    ],
+    "191": [
+      "master_plan_check_provider_health_(skip_for_local)"
+    ],
+    "192": [
+      "master_plan_check_providers"
+    ],
+    "193": [
+      "master_plan_check_workspace"
+    ],
+    "194": [
+      "master_plan_clean_previous_builds"
+    ],
+    "195": [
+      "master_plan_clear_existing"
+    ],
+    "196": [
+      "master_plan_cli_&_ux"
+    ],
+    "197": [
+      "master_plan_complexity_\u2192_minimum_capability_requirements"
+    ],
+    "198": [
+      "master_plan_conditional:_reason_\u2192_execute_tool_or_format_output"
+    ],
+    "199": [
+      "master_plan_conditional_routing"
+    ],
+    "200": [
+      "master_plan_configure_llamaindex_settings"
+    ],
+    "201": [
+      "master_plan_context_window_bonus"
+    ],
+    "202": [
+      "master_plan_core_orchestration"
+    ],
+    "203": [
+      "master_plan_cost_control"
+    ],
+    "204": [
+      "master_plan_cost_efficiency_(lower_cost_=_higher_score_for_simple_tasks)"
+    ],
+    "205": [
+      "master_plan_create_agent"
+    ],
+    "206": [
+      "master_plan_create_fresh_index"
+    ],
+    "207": [
+      "master_plan_create_install_dir"
+    ],
+    "208": [
+      "master_plan_create_install_directory"
+    ],
+    "209": [
+      "master_plan_create_structuredtool_which_auto_generates_args_schema"
+    ],
+    "210": [
+      "master_plan_decorator_for_easy_registration"
+    ],
+    "211": [
+      "master_plan_detect_architecture"
+    ],
+    "212": [
+      "master_plan_detect_platform"
+    ],
+    "213": [
+      "master_plan_display_response"
+    ],
+    "214": [
+      "master_plan_download"
+    ],
+    "215": [
+      "master_plan_download_url"
+    ],
+    "216": [
+      "master_plan_download_url_(github_releases)"
+    ],
+    "217": [
+      "master_plan_edges"
+    ],
+    "218": [
+      "master_plan_embedding"
+    ],
+    "219": [
+      "master_plan_emergency_fallback_\u2014_any_available_model"
+    ],
+    "220": [
+      "master_plan_ensure_proper_closing"
+    ],
+    "221": [
+      "master_plan_entry_point_for_`python__m_ultron`"
+    ],
+    "222": [
+      "master_plan_estimated_based_on_model_pricing"
+    ],
+    "223": [
+      "master_plan_execute_query"
+    ],
+    "224": [
+      "master_plan_fallback_to_cl100k_base_(gpt_4_claude_compatible)"
+    ],
+    "225": [
+      "master_plan_filter_by_pattern_if_provided"
+    ],
+    "226": [
+      "master_plan_find_all_indexable_files"
+    ],
+    "227": [
+      "master_plan_first,_validate"
+    ],
+    "228": [
+      "master_plan_fix_trailing_commas"
+    ],
+    "229": [
+      "master_plan_fix_unescaped_newlines_in_strings"
+    ],
+    "230": [
+      "master_plan_generate_unified_diff"
+    ],
+    "231": [
+      "master_plan_get_key_from_https:__build_nvidia_com_"
+    ],
+    "232": [
+      "master_plan_get_model"
+    ],
+    "233": [
+      "master_plan_global_counter"
+    ],
+    "234": [
+      "master_plan_global_indexer_instance"
+    ],
+    "235": [
+      "master_plan_global_registry"
+    ],
+    "236": [
+      "master_plan_global_registry_instance"
+    ],
+    "237": [
+      "master_plan_global_router_instance"
+    ],
+    "238": [
+      "master_plan_global_settings_instance"
+    ],
+    "239": [
+      "master_plan_global_tracer"
+    ],
+    "240": [
+      "master_plan_global_tracker"
+    ],
+    "241": [
+      "master_plan_implementation"
+    ],
+    "242": [
+      "master_plan_in_production,_cache_health_check_results"
+    ],
+    "243": [
+      "master_plan_index_all"
+    ],
+    "244": [
+      "master_plan_initialize_config"
+    ],
+    "245": [
+      "master_plan_initialize_indexer"
+    ],
+    "246": [
+      "master_plan_initialize_tracing"
+    ],
+    "247": [
+      "master_plan_inject_as_system_context"
+    ],
+    "248": [
+      "master_plan_invoke"
+    ],
+    "249": [
+      "master_plan_known_good_models_for_coding_\u2014_capabilities_inferred_from_model_name"
+    ],
+    "250": [
+      "master_plan_last_resort:_assume_entire_content_is_json"
+    ],
+    "251": [
+      "master_plan_load_file_hashes"
+    ],
+    "252": [
+      "master_plan_logging"
+    ],
+    "253": [
+      "master_plan_map_arch"
+    ],
+    "254": [
+      "master_plan_model_defaults"
+    ],
+    "255": [
+      "master_plan_nim_model_catalog_\u2014_update_as_nim_adds_models"
+    ],
+    "256": [
+      "master_plan_no_subcommand_\u2014_start_interactive_repl"
+    ],
+    "257": [
+      "master_plan_nodes"
+    ],
+    "258": [
+      "master_plan_observability"
+    ],
+    "259": [
+      "master_plan_output_parser_utilities"
+    ],
+    "260": [
+      "master_plan_packaging_pyinstaller_spec"
+    ],
+    "261": [
+      "master_plan_persist"
+    ],
+    "262": [
+      "master_plan_prefer_local_for_privacy_offline"
+    ],
+    "263": [
+      "master_plan_prefer_nim_(primary_provider)"
+    ],
+    "264": [
+      "master_plan_provider_abstraction_\u2014_nvidia_nim_primary"
+    ],
+    "265": [
+      "master_plan_provider_api_keys_(nim_primary)"
+    ],
+    "266": [
+      "master_plan_pyproject_toml_\u2014_exact_versions_for_reproducible_builds"
+    ],
+    "267": [
+      "master_plan_recreate_query_engine"
+    ],
+    "268": [
+      "master_plan_register"
+    ],
+    "269": [
+      "master_plan_register_all_filesystem_tools"
+    ],
+    "270": [
+      "master_plan_register_the_tool"
+    ],
+    "271": [
+      "master_plan_retrieval_&_rag"
+    ],
+    "272": [
+      "master_plan_return_custom_langchain_model"
+    ],
+    "273": [
+      "master_plan_routing_functions"
+    ],
+    "274": [
+      "master_plan_run_in_thread_pool_for_async"
+    ],
+    "275": [
+      "master_plan_run_pyinstaller"
+    ],
+    "276": [
+      "master_plan_safety"
+    ],
+    "277": [
+      "master_plan_sandbox_(docker)"
+    ],
+    "278": [
+      "master_plan_save_to_long_term_memory"
+    ],
+    "279": [
+      "master_plan_score_model_(higher_=_better)"
+    ],
+    "280": [
+      "master_plan_scripts_install_ps1_\u2014_windows_powershell_installer"
+    ],
+    "281": [
+      "master_plan_scripts_install_sh_\u2014_unix_linux_macos_installer"
+    ],
+    "282": [
+      "master_plan_security_&_safety"
+    ],
+    "283": [
+      "master_plan_setup_chromadb"
+    ],
+    "284": [
+      "master_plan_should_be:_nim_\u2192_anthropic_\u2192_openai_\u2192_groq_\u2192_google_\u2192_ollama"
+    ],
+    "285": [
+      "master_plan_should_have_tools_registered"
+    ],
+    "286": [
+      "master_plan_show_thinking_indicator"
+    ],
+    "287": [
+      "master_plan_simple_query_that_should_produce_answer"
+    ],
+    "288": [
+      "master_plan_simplified_\u2014_in_production,_use_a_dedicated_planner_llm_call"
+    ],
+    "289": [
+      "master_plan_skip_hidden,_binary,_large_files"
+    ],
+    "290": [
+      "master_plan_src_ultron_agents_roles_security_reviewer_py"
+    ],
+    "291": [
+      "master_plan_src_ultron_core_providers_anthropic_py"
+    ],
+    "292": [
+      "master_plan_src_ultron_core_providers_custom_py"
+    ],
+    "293": [
+      "master_plan_src_ultron_core_providers_ollama_py_\u2014_local_models"
+    ],
+    "294": [
+      "master_plan_src_ultron_tools_my_tool_py"
+    ],
+    "295": [
+      "master_plan_start_file_watcher"
+    ],
+    "296": [
+      "master_plan_structured_output_&_validation"
+    ],
+    "297": [
+      "master_plan_structured_output_support"
+    ],
+    "298": [
+      "master_plan_tool_use_support"
+    ],
+    "299": [
+      "master_plan_tools_&_utilities"
+    ],
+    "300": [
+      "master_plan_try_to_find_bare_json_object"
+    ],
+    "301": [
+      "master_plan_try_to_find_json_in_markdown_code_fences"
+    ],
+    "302": [
+      "master_plan_try_to_get_model_specific_encoder"
+    ],
+    "303": [
+      "master_plan_try_to_load_existing_index"
+    ],
+    "304": [
+      "master_plan_try_to_parse_from_last_message"
+    ],
+    "305": [
+      "master_plan_try_to_repair_common_issues"
+    ],
+    "306": [
+      "master_plan_ultron_cli_ai_agent_\u2014_master_plan_md"
+    ],
+    "307": [
+      "master_plan_ultron_configuration_\u2014_copy_to__ultron__env_in_your_workspace"
+    ],
+    "308": [
+      "master_plan_use_code_aware_splitter"
+    ],
+    "309": [
+      "master_plan_use_only_security_relevant_tools"
+    ],
+    "310": [
+      "master_plan_use_retrieval_tool_if_available"
+    ],
+    "311": [
+      "master_plan_validate_args"
+    ],
+    "312": [
+      "master_plan_web_search_(optional)"
+    ],
+    "313": [
+      "master_plan_workspace"
+    ],
+    "314": [
+      "master_plan_write_diff_to_temp_file"
+    ],
+    "315": [
+      "obsidian_app"
+    ],
+    "316": [
+      "pkg_ultron"
+    ],
+    "317": [
+      "readme_add_new_tools"
+    ],
+    "318": [
+      "readme_anthropic_api_key=___"
+    ],
+    "319": [
+      "readme_architecture"
+    ],
+    "320": [
+      "readme_available_tools"
+    ],
+    "321": [
+      "readme_code_creation"
+    ],
+    "322": [
+      "readme_complex_tasks_with_planning,_coding,_review,_testing"
+    ],
+    "323": [
+      "readme_configuration"
+    ],
+    "324": [
+      "readme_contributing"
+    ],
+    "325": [
+      "readme_development"
+    ],
+    "326": [
+      "readme_features"
+    ],
+    "327": [
+      "readme_license"
+    ],
+    "328": [
+      "readme_lint"
+    ],
+    "329": [
+      "readme_linux_macos"
+    ],
+    "330": [
+      "readme_manual_install"
+    ],
+    "331": [
+      "readme_model_routing"
+    ],
+    "332": [
+      "readme_multi_agent_mode_(default)"
+    ],
+    "333": [
+      "readme_multi_agent_pipeline"
+    ],
+    "334": [
+      "readme_openai_api_key=___"
+    ],
+    "335": [
+      "readme_optional_fallbacks:"
+    ],
+    "336": [
+      "readme_other_commands"
+    ],
+    "337": [
+      "readme_quick_install"
+    ],
+    "338": [
+      "readme_react_agent_loop"
+    ],
+    "339": [
+      "readme_run_tests"
+    ],
+    "340": [
+      "readme_simple_q&a"
+    ],
+    "341": [
+      "readme_single_agent_mode_(direct_react)"
+    ],
+    "342": [
+      "readme_stack"
+    ],
+    "343": [
+      "readme_tool_use"
+    ],
+    "344": [
+      "readme_ultron"
+    ],
+    "345": [
+      "readme_usage"
+    ],
+    "346": [
+      "readme_windows_(powershell)"
+    ],
+    "347": [
+      "src_ultron_cli_init"
+    ]
+  },
+  "cohesion": {
+    "0": 0.01738943752683555,
+    "1": 0.052160493827160495,
+    "2": 0.05063291139240506,
+    "3": 0.03942652329749104,
+    "4": 0.07197763801537387,
+    "5": 0.058673469387755105,
+    "6": 0.05813953488372093,
+    "7": 0.07017543859649122,
+    "8": 0.08961593172119488,
+    "9": 0.07112375533428165,
+    "10": 0.10317460317460317,
+    "11": 0.08901515151515152,
+    "12": 0.08817204301075268,
+    "13": 0.09113300492610837,
+    "14": 0.0960591133004926,
+    "15": 0.10837438423645321,
+    "16": 0.0812807881773399,
+    "17": 0.1111111111111111,
+    "18": 0.12169312169312169,
+    "19": 0.12169312169312169,
+    "20": 0.12698412698412698,
+    "21": 0.09116809116809117,
+    "22": 0.08262108262108261,
+    "23": 0.09686609686609686,
+    "24": 0.14153846153846153,
+    "25": 0.08923076923076922,
+    "26": 0.10666666666666667,
+    "27": 0.08,
+    "28": 0.16304347826086957,
+    "29": 0.09782608695652174,
+    "30": 0.14285714285714285,
+    "31": 0.17142857142857143,
+    "32": 0.09523809523809523,
+    "33": 0.12105263157894737,
+    "34": 0.17543859649122806,
+    "35": 0.22807017543859648,
+    "36": 0.1111111111111111,
+    "37": 0.16176470588235295,
+    "38": 0.125,
+    "39": 0.13970588235294118,
+    "40": 0.125,
+    "41": 0.16911764705882354,
+    "42": 0.20833333333333334,
+    "43": 0.13333333333333333,
+    "44": 0.17142857142857143,
+    "45": 0.24761904761904763,
+    "46": 0.17582417582417584,
+    "47": 0.1978021978021978,
+    "48": 0.15384615384615385,
+    "49": 0.23076923076923078,
+    "50": 0.24358974358974358,
+    "51": 0.15384615384615385,
+    "52": 0.24242424242424243,
+    "53": 0.18181818181818182,
+    "54": 0.28888888888888886,
+    "55": 0.28888888888888886,
+    "56": 0.3333333333333333,
+    "57": 0.2,
+    "58": 0.2,
+    "59": 0.24444444444444444,
+    "60": 0.2222222222222222,
+    "61": 0.2222222222222222,
+    "62": 0.2857142857142857,
+    "63": 0.35714285714285715,
+    "64": 0.25,
+    "65": 0.3333333333333333,
+    "66": 0.2857142857142857,
+    "67": 0.3333333333333333,
+    "68": 0.3333333333333333,
+    "69": 0.4,
+    "70": 0.5,
+    "71": 0.5,
+    "72": 0.5,
+    "73": 0.5,
+    "74": 0.5,
+    "75": 0.6666666666666666,
+    "76": 0.6666666666666666,
+    "77": 1.0,
+    "78": 1.0,
+    "79": 1.0,
+    "80": 1.0,
+    "81": 1.0,
+    "82": 1.0,
+    "83": 1.0,
+    "84": 1.0,
+    "85": 1.0,
+    "86": 1.0,
+    "87": 1.0,
+    "88": 1.0,
+    "89": 1.0,
+    "90": 1.0,
+    "91": 1.0,
+    "92": 1.0,
+    "93": 1.0,
+    "94": 1.0,
+    "95": 1.0,
+    "96": 1.0,
+    "97": 1.0,
+    "98": 1.0,
+    "99": 1.0,
+    "100": 1.0,
+    "101": 1.0,
+    "102": 1.0,
+    "103": 1.0,
+    "104": 1.0,
+    "105": 1.0,
+    "106": 1.0,
+    "107": 1.0,
+    "108": 1.0,
+    "109": 1.0,
+    "110": 1.0,
+    "111": 1.0,
+    "112": 1.0,
+    "113": 1.0,
+    "114": 1.0,
+    "115": 1.0,
+    "116": 1.0,
+    "117": 1.0,
+    "118": 1.0,
+    "119": 1.0,
+    "120": 1.0,
+    "121": 1.0,
+    "122": 1.0,
+    "123": 1.0,
+    "124": 1.0,
+    "125": 1.0,
+    "126": 1.0,
+    "127": 1.0,
+    "128": 1.0,
+    "129": 1.0,
+    "130": 1.0,
+    "131": 1.0,
+    "132": 1.0,
+    "133": 1.0,
+    "134": 1.0,
+    "135": 1.0,
+    "136": 1.0,
+    "137": 1.0,
+    "138": 1.0,
+    "139": 1.0,
+    "140": 1.0,
+    "141": 1.0,
+    "142": 1.0,
+    "143": 1.0,
+    "144": 1.0,
+    "145": 1.0,
+    "146": 1.0,
+    "147": 1.0,
+    "148": 1.0,
+    "149": 1.0,
+    "150": 1.0,
+    "151": 1.0,
+    "152": 1.0,
+    "153": 1.0,
+    "154": 1.0,
+    "155": 1.0,
+    "156": 1.0,
+    "157": 1.0,
+    "158": 1.0,
+    "159": 1.0,
+    "160": 1.0,
+    "161": 1.0,
+    "162": 1.0,
+    "163": 1.0,
+    "164": 1.0,
+    "165": 1.0,
+    "166": 1.0,
+    "167": 1.0,
+    "168": 1.0,
+    "169": 1.0,
+    "170": 1.0,
+    "171": 1.0,
+    "172": 1.0,
+    "173": 1.0,
+    "174": 1.0,
+    "175": 1.0,
+    "176": 1.0,
+    "177": 1.0,
+    "178": 1.0,
+    "179": 1.0,
+    "180": 1.0,
+    "181": 1.0,
+    "182": 1.0,
+    "183": 1.0,
+    "184": 1.0,
+    "185": 1.0,
+    "186": 1.0,
+    "187": 1.0,
+    "188": 1.0,
+    "189": 1.0,
+    "190": 1.0,
+    "191": 1.0,
+    "192": 1.0,
+    "193": 1.0,
+    "194": 1.0,
+    "195": 1.0,
+    "196": 1.0,
+    "197": 1.0,
+    "198": 1.0,
+    "199": 1.0,
+    "200": 1.0,
+    "201": 1.0,
+    "202": 1.0,
+    "203": 1.0,
+    "204": 1.0,
+    "205": 1.0,
+    "206": 1.0,
+    "207": 1.0,
+    "208": 1.0,
+    "209": 1.0,
+    "210": 1.0,
+    "211": 1.0,
+    "212": 1.0,
+    "213": 1.0,
+    "214": 1.0,
+    "215": 1.0,
+    "216": 1.0,
+    "217": 1.0,
+    "218": 1.0,
+    "219": 1.0,
+    "220": 1.0,
+    "221": 1.0,
+    "222": 1.0,
+    "223": 1.0,
+    "224": 1.0,
+    "225": 1.0,
+    "226": 1.0,
+    "227": 1.0,
+    "228": 1.0,
+    "229": 1.0,
+    "230": 1.0,
+    "231": 1.0,
+    "232": 1.0,
+    "233": 1.0,
+    "234": 1.0,
+    "235": 1.0,
+    "236": 1.0,
+    "237": 1.0,
+    "238": 1.0,
+    "239": 1.0,
+    "240": 1.0,
+    "241": 1.0,
+    "242": 1.0,
+    "243": 1.0,
+    "244": 1.0,
+    "245": 1.0,
+    "246": 1.0,
+    "247": 1.0,
+    "248": 1.0,
+    "249": 1.0,
+    "250": 1.0,
+    "251": 1.0,
+    "252": 1.0,
+    "253": 1.0,
+    "254": 1.0,
+    "255": 1.0,
+    "256": 1.0,
+    "257": 1.0,
+    "258": 1.0,
+    "259": 1.0,
+    "260": 1.0,
+    "261": 1.0,
+    "262": 1.0,
+    "263": 1.0,
+    "264": 1.0,
+    "265": 1.0,
+    "266": 1.0,
+    "267": 1.0,
+    "268": 1.0,
+    "269": 1.0,
+    "270": 1.0,
+    "271": 1.0,
+    "272": 1.0,
+    "273": 1.0,
+    "274": 1.0,
+    "275": 1.0,
+    "276": 1.0,
+    "277": 1.0,
+    "278": 1.0,
+    "279": 1.0,
+    "280": 1.0,
+    "281": 1.0,
+    "282": 1.0,
+    "283": 1.0,
+    "284": 1.0,
+    "285": 1.0,
+    "286": 1.0,
+    "287": 1.0,
+    "288": 1.0,
+    "289": 1.0,
+    "290": 1.0,
+    "291": 1.0,
+    "292": 1.0,
+    "293": 1.0,
+    "294": 1.0,
+    "295": 1.0,
+    "296": 1.0,
+    "297": 1.0,
+    "298": 1.0,
+    "299": 1.0,
+    "300": 1.0,
+    "301": 1.0,
+    "302": 1.0,
+    "303": 1.0,
+    "304": 1.0,
+    "305": 1.0,
+    "306": 1.0,
+    "307": 1.0,
+    "308": 1.0,
+    "309": 1.0,
+    "310": 1.0,
+    "311": 1.0,
+    "312": 1.0,
+    "313": 1.0,
+    "314": 1.0,
+    "315": 1.0,
+    "316": 1.0,
+    "317": 1.0,
+    "318": 1.0,
+    "319": 1.0,
+    "320": 1.0,
+    "321": 1.0,
+    "322": 1.0,
+    "323": 1.0,
+    "324": 1.0,
+    "325": 1.0,
+    "326": 1.0,
+    "327": 1.0,
+    "328": 1.0,
+    "329": 1.0,
+    "330": 1.0,
+    "331": 1.0,
+    "332": 1.0,
+    "333": 1.0,
+    "334": 1.0,
+    "335": 1.0,
+    "336": 1.0,
+    "337": 1.0,
+    "338": 1.0,
+    "339": 1.0,
+    "340": 1.0,
+    "341": 1.0,
+    "342": 1.0,
+    "343": 1.0,
+    "344": 1.0,
+    "345": 1.0,
+    "346": 1.0,
+    "347": 1.0
+  },
+  "gods": [
+    {
+      "id": "project_obsidian_plugins_hermes_console_main_o",
+      "label": "o",
+      "degree": 129
+    },
+    {
+      "id": "project_obsidian_plugins_hermes_console_main_g",
+      "label": "g()",
+      "degree": 113
+    },
+    {
+      "id": "project_obsidian_plugins_hermes_console_main_constructor",
+      "label": "constructor()",
+      "degree": 84
+    },
+    {
+      "id": "project_obsidian_plugins_hermes_console_main_r",
+      "label": "r()",
+      "degree": 79
+    },
+    {
+      "id": "project_obsidian_plugins_hermes_console_main_a",
+      "label": "a()",
+      "degree": 57
+    },
+    {
+      "id": "project_obsidian_plugins_hermes_console_main_v",
+      "label": "V",
+      "degree": 56
+    },
+    {
+      "id": "project_obsidian_plugins_hermes_console_main_w",
+      "label": "w()",
+      "degree": 51
+    },
+    {
+      "id": "project_obsidian_plugins_hermes_console_main_c",
+      "label": "c()",
+      "degree": 48
+    },
+    {
+      "id": "project_obsidian_plugins_hermes_console_main_u",
+      "label": "u()",
+      "degree": 46
+    },
+    {
+      "id": "project_obsidian_plugins_hermes_console_main_d",
+      "label": "d()",
+      "degree": 45
+    }
+  ],
+  "surprises": [
+    {
+      "source": "constructor()",
+      "target": "F()",
+      "source_files": [
+        "Project/.obsidian/plugins/hermes-console/main.js",
+        ".obsidian/plugins/hermes-agent/main.js"
+      ],
+      "confidence": "INFERRED",
+      "relation": "indirect_call",
+      "why": "inferred connection - not explicitly stated in source; connects across different repos/directories; bridges separate communities"
+    },
+    {
+      "source": "i",
+      "target": "F()",
+      "source_files": [
+        "Project/.obsidian/plugins/hermes-console/main.js",
+        ".obsidian/plugins/hermes-agent/main.js"
+      ],
+      "confidence": "INFERRED",
+      "relation": "indirect_call",
+      "why": "inferred connection - not explicitly stated in source; connects across different repos/directories; bridges separate communities"
+    },
+    {
+      "source": "p()",
+      "target": "F()",
+      "source_files": [
+        "Project/.obsidian/plugins/hermes-console/main.js",
+        ".obsidian/plugins/hermes-agent/main.js"
+      ],
+      "confidence": "INFERRED",
+      "relation": "indirect_call",
+      "why": "inferred connection - not explicitly stated in source; connects across different repos/directories; bridges separate communities"
+    },
+    {
+      "source": "r()",
+      "target": "F()",
+      "source_files": [
+        "Project/.obsidian/plugins/hermes-console/main.js",
+        ".obsidian/plugins/hermes-agent/main.js"
+      ],
+      "confidence": "INFERRED",
+      "relation": "indirect_call",
+      "why": "inferred connection - not explicitly stated in source; connects across different repos/directories; bridges separate communities"
+    },
+    {
+      "source": "_renderRows()",
+      "target": "F()",
+      "source_files": [
+        "Project/.obsidian/plugins/hermes-console/main.js",
+        ".obsidian/plugins/hermes-agent/main.js"
+      ],
+      "confidence": "INFERRED",
+      "relation": "indirect_call",
+      "why": "inferred connection - not explicitly stated in source; connects across different repos/directories; bridges separate communities"
+    }
+  ],
+  "tokens": {
+    "input": 0,
+    "output": 0
+  }
+}
