@@ -41,16 +41,38 @@ cd "$INSTALL_DIR"
 
 # Clone or update repository
 echo "[3/5] Installing Ultron..."
+REPO_URL="https://github.com/Lucas-Grid/Ultron.git"
+HAVE_REPO=false
+
 if [ -d ".git" ]; then
     echo "  Updating existing installation..."
-    git pull --quiet
-else
+    git remote set-url origin "$REPO_URL" 2>/dev/null || true
+    if git pull --quiet 2>/dev/null; then
+        HAVE_REPO=true
+        echo "  Updated from $REPO_URL"
+    fi
+fi
+
+if [ "$HAVE_REPO" = "false" ]; then
     echo "  Cloning repository..."
-    if git clone https://github.com/Lucas-Grid/Ultron.git . --quiet 2>/dev/null; then
-        echo "  Cloned from https://github.com/Lucas-Grid/Ultron"
-        echo "  Cloned successfully"
+    TMP=".ultron_clone_tmp"
+    rm -rf "$TMP"
+    if git clone "$REPO_URL" "$TMP" --quiet 2>/dev/null; then
+        # Move contents (incl. .git) into INSTALL_DIR
+        shopt -s dotglob
+        mv "$TMP"/* "$INSTALL_DIR"/ 2>/dev/null || true
+        shopt -u dotglob
+        rm -rf "$TMP"
+        HAVE_REPO=true
+        echo "  Cloned from $REPO_URL"
     else
-        echo "  NOTE: Git clone failed. Continuing with local files..."
+        echo "  NOTE: Git clone failed. Checking for existing source..."
+        if [ -f "pyproject.toml" ]; then
+            HAVE_REPO=true
+        else
+            echo "  ERROR: No source code and clone failed. Check network and retry."
+            exit 1
+        fi
     fi
 fi
 
@@ -123,4 +145,4 @@ echo "  1. Edit .ultron/.env with your API keys"
 echo "  2. Run: ultron doctor"
 echo "  3. Run: ultron run 'your task'"
 echo ""
-echo "Docs: https://github.com/user/Ultron/blob/main/README.md"
+echo "Docs: https://github.com/Lucas-Grid/Ultron/blob/main/README.md"

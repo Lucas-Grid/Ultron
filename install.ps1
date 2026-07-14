@@ -1,69 +1,107 @@
 # Ultron Installer for Windows (PowerShell)
-# Usage: irm https://raw.githubusercontent.com/.../install.ps1 | iex
+# Usage: irm https://raw.githubusercontent.com/Lucas-Grid/Ultron/main/install.ps1 | iex
 # Or: powershell -ExecutionPolicy Bypass -File install.ps1
 
 param(
     [string]$InstallDir = "$HOME\Ultron",
-    [string]$PythonVersion = "3.11",
+    [string]$RepoUrl = "https://github.com/Lucas-Grid/Ultron.git",
     [switch]$AddToPath = $true
 )
 
 $ErrorActionPreference = "Stop"
+
+function Write-Step($n, $msg) { Write-Host "[$n] $msg" -ForegroundColor Yellow }
+function Write-OK($msg)       { Write-Host "  $msg" -ForegroundColor Green }
+function Write-Warn($msg)     { Write-Host "  $msg" -ForegroundColor Yellow }
+function Write-Err($msg)      { Write-Host "  ERROR: $msg" -ForegroundColor Red }
 
 Write-Host "======================================" -ForegroundColor Cyan
 Write-Host "  Ultron Installer for Windows" -ForegroundColor Cyan
 Write-Host "======================================" -ForegroundColor Cyan
 Write-Host ""
 
-# Check Python
-Write-Host "[1/5] Checking Python installation..." -ForegroundColor Yellow
+# 1. Check Python
+Write-Step "1/5" "Checking Python installation..."
 try {
     $pythonCmd = Get-Command python -ErrorAction Stop
-    $pythonVersion = & python --version 2>&1
-    Write-Host "  Found: $pythonVersion" -ForegroundColor Green
+    $pv = & python --version 2>&1
+    Write-OK "Found: $pv"
 } catch {
-    Write-Host "  ERROR: Python not found. Please install Python 3.11+ from https://python.org" -ForegroundColor Red
+    Write-Err "Python not found. Install Python 3.11+ from https://python.org"
     exit 1
 }
 
-# Create install directory
-Write-Host "[2/5] Creating install directory: $InstallDir" -ForegroundColor Yellow
+# 2. Create install directory
+Write-Step "2/5" "Preparing install directory: $InstallDir"
 if (!(Test-Path $InstallDir)) {
     New-Item -ItemType Directory -Path $InstallDir | Out-Null
-    Write-Host "  Created directory" -ForegroundColor Green
+    Write-OK "Created directory"
 } else {
-    Write-Host "  Directory exists" -ForegroundColor Green
+    Write-OK "Directory exists"
 }
 
-# Clone or update repository
-Write-Host "[3/5] Installing Ultron..." -ForegroundColor Yellow
+# 3. Get source code (clone or repair existing git repo)
+Write-Step "3/5" "Installing Ultron source..."
 Set-Location $InstallDir
 
+$haveRepo = $false
 if (Test-Path ".git") {
-    Write-Host "  Updating existing installation..." -ForegroundColor Yellow
-    git pull --quiet
-} else {
-    Write-Host "  Cloning repository..." -ForegroundColor Yellow
-    if (git clone https://github.com/Lucas-Grid/Ultron.git . --quiet 2>$null) {
-        Write-Host "  Cloned from https://github.com/Lucas-Grid/Ultron" -ForegroundColor Green
+    # Existing .git — make sure remote is correct, then pull
+    try {
+        $remote = git remote get-url origin 2>$null
+        if ($remote -ne $RepoUrl) {
+            git remote set-url origin $RepoUrl
+        }
+        git pull --quiet 2>$null
+        if ($LASTEXITCODE -eq 0) {
+            $haveRepo = $true
+            Write-OK "Updated existing repository"
+        }
+    } catch { }
+}
+
+if (-not $haveRepo) {
+    # Try cloning into a temp subdir then move contents in (avoids "clone into non-empty dir" issues)
+    $tmp = Join-Path $InstallDir ".ultron_clone_tmp"
+    if (Test-Path $tmp) { Remove-Item -Recurse -Force $tmp }
+    if (git clone $RepoUrl $tmp --quiet 2>$null) {
+        # Move everything (including .git) into InstallDir
+        Get-ChildItem -Path $tmp -Force | ForEach-Object {
+            Move-Item -Path $_.FullName -Destination $InstallDir -Force
+        }
+        Remove-Item $tmp -Recurse -Force -ErrorAction SilentlyContinue
+        $haveRepo = $true
+        Write-OK "Cloned from $RepoUrl"
     } else {
-        Write-Host "  NOTE: Git clone failed (not a git repo?). Continuing with local files..." -ForegroundColor Yellow
+        Write-Warn "Git clone failed. Checking for existing source files..."
+        $haveRepo = (Test-Path "pyproject.toml")
+        if (-not $haveRepo) {
+            Write-Err "No source code available and git clone failed. Check your network/proxy and retry."
+            exit 1
+        }
     }
 }
 
-# Create virtual environment
-Write-Host "[4/5] Setting up virtual environment..." -ForegroundColor Yellow
+# 4. Virtual environment + dependencies
+Write-Step "4/5" "Setting up virtual environment..."
 if (!(Test-Path "venv")) {
     python -m venv venv
-    Write-Host "  Created venv" -ForegroundColor Green
+    Write-OK "Created venv"
 } else {
-    Write-Host "  Venv exists" -ForegroundColor Green
+    Write-OK "Venv exists"
 }
 
-# Activate and install dependencies
-Write-Host "  Installing dependencies..." -ForegroundColor Yellow
-.\venv\Scripts\Activate.ps1
-pip install -e ".[dev]" --quiet --upgrade pip
+# Activate and install
+. .\venv\Scripts\Activate.ps1
+Write-Host "  Upgrading pip..." -ForegroundColor Yellow
+python -m pip install --upgrade pip --quiet 2>$null
+Write-Host "  Installing dependencies (this may take a few minutes)..." -ForegroundColor Yellow
+pip install -e ".[dev]"
+if ($LASTEXITCODE -ne 0) {
+    Write-Err "Dependency installation failed. See output above."
+    exit 1
+}
+Write-OK "Dependencies installed"
 
 # Create .env template
 if (!(Test-Path ".ultron\.env")) {
@@ -74,20 +112,20 @@ NVIDIA_API_KEY=your_api_key_here
 # ANTHROPIC_API_KEY=
 # OPENAI_API_KEY=
 "@ | Out-File -FilePath ".ultron\.env" -Encoding utf8
-    Write-Host "  Created .ultron\.env template - EDIT THIS FILE WITH YOUR API KEYS" -ForegroundColor Yellow
+    Write-Warn "Created .ultron\.env template - EDIT THIS FILE WITH YOUR API KEYS"
 }
 
-# Add to PATH (optional)
+# 5. PATH
 if ($AddToPath) {
-    Write-Host "[5/5] Adding Ultron to PATH..." -ForegroundColor Yellow
+    Write-Step "5/5" "Adding Ultron to PATH..."
     $ultronPath = "$InstallDir\venv\Scripts"
     $currentPath = [Environment]::GetEnvironmentVariable("Path", "User")
     if ($currentPath -notlike "*$ultronPath*") {
         [Environment]::SetEnvironmentVariable("Path", "$currentPath;$ultronPath", "User")
-        Write-Host "  Added to user PATH" -ForegroundColor Green
-        Write-Host "  NOTE: Restart your terminal for PATH changes to take effect" -ForegroundColor Yellow
+        Write-OK "Added to user PATH"
+        Write-Warn "Restart your terminal for PATH changes to take effect"
     } else {
-        Write-Host "  Already in PATH" -ForegroundColor Green
+        Write-OK "Already in PATH"
     }
 }
 
@@ -101,4 +139,4 @@ Write-Host "  1. Edit .ultron\.env with your API keys" -ForegroundColor White
 Write-Host "  2. Run: ultron doctor" -ForegroundColor White
 Write-Host "  3. Run: ultron run 'your task'" -ForegroundColor White
 Write-Host ""
-Write-Host "Docs: https://github.com/user/Ultron/blob/main/README.md" -ForegroundColor Cyan
+Write-Host "Docs: https://github.com/Lucas-Grid/Ultron/blob/main/README.md" -ForegroundColor Cyan
